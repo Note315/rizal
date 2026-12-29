@@ -1,0 +1,570 @@
+---
+const stages = [
+  {
+    id: 'stage-01',
+    num: '01',
+    title: 'Business Research & Advertising Plan',
+    intro: 'Understand the business before spending the advertising budget.',
+    lead: 'I review:',
+    items: [
+      'Products and services',
+      'Target market',
+      'Customer problems',
+      'Offers and unique selling points',
+      'Pricing and product costs',
+      'Sales process',
+      'Competitor positioning',
+    ],
+    note: 'The goal is to identify what the business wants to achieve and how advertising can support that objective.',
+  },
+  {
+    id: 'stage-02',
+    num: '02',
+    title: 'Advertising Budget Planning',
+    intro: 'Set an advertising budget based on business economics rather than guesswork.',
+    lead: 'My planning process includes:',
+    items: [
+      'Calculating gross profit',
+      'Determining the target Cost per Acquisition',
+      'Estimating the initial testing budget',
+      'Setting spending limits',
+      'Defining acceptable acquisition costs',
+    ],
+    note: 'This helps establish realistic campaign targets and reduce unnecessary spending.',
+  },
+  {
+    id: 'stage-03',
+    num: '03',
+    title: 'Meta Business Account Setup',
+    intro: 'Prepare the advertising infrastructure before launching campaigns.',
+    lead: 'Setup includes:',
+    items: [
+      'Meta Business Portfolio',
+      'Meta Ads Manager and Ad Account',
+      'Facebook Page connection',
+      'Instagram Business Account connection',
+      'Payment method configuration',
+      'Account access and security checks',
+    ],
+  },
+  {
+    id: 'stage-04',
+    num: '04',
+    title: 'Tracking & Conversion Setup',
+    intro: 'Set up tracking to understand what happens after people interact with an advertisement.',
+    lead: 'Depending on the business infrastructure, this can include:',
+    items: [
+      'Meta Pixel',
+      'Conversion API',
+      'Standard and custom events',
+      'Event testing and validation',
+      'WhatsApp lead tracking',
+      'Offline conversion measurement',
+    ],
+    note: 'The goal is to connect advertising activity with meaningful customer actions and business results.',
+  },
+  {
+    id: 'stage-05',
+    num: '05',
+    title: 'Audience & Campaign Structure',
+    intro: 'Organize campaigns around business objectives and customer behavior.',
+    lead: 'Audience planning may include:',
+    items: [
+      'New audiences',
+      'Engaged audiences',
+      'Existing customers',
+      'Website visitors',
+      'Instagram engagers',
+      'Customer lists',
+    ],
+    note: 'Campaigns are structured across three levels.',
+  },
+  {
+    id: 'stage-06',
+    num: '06',
+    title: 'Ad Creative Production',
+    intro: 'Develop advertising creatives based on customer problems and product benefits.',
+    lead: 'Each creative is planned around four elements:',
+    items: [
+      'Audience',
+      'Problem',
+      'Advertising Angle',
+      'Creative Format',
+    ],
+    formats: [
+      'UGC-style videos',
+      'Product demonstrations',
+      'Customer testimonials',
+      'Lifestyle videos',
+      'Behind-the-scenes content',
+      'Static images',
+      'Promotional graphics',
+    ],
+    formula: ['Hook', 'Problem', 'Solution', 'Benefit', 'Offer', 'Call to Action'],
+  },
+  {
+    id: 'stage-07',
+    num: '07',
+    title: 'Campaign Launch & Quality Check',
+    intro: 'Before publishing, review campaign settings and advertising assets.',
+    lead: 'The final check covers:',
+    items: [
+      'Campaign objective',
+      'Budget and schedule',
+      'Conversion settings',
+      'Audience and location',
+      'Ad placements',
+      'Creative and copy',
+      'Destination URL',
+      'Tracking configuration',
+      'Payment status',
+    ],
+    note: 'Campaigns are published after the required settings and tracking have been checked.',
+  },
+  {
+    id: 'stage-08',
+    num: '08',
+    title: 'Testing & Performance Evaluation',
+    intro: 'Testing helps identify which creative angles, messages, and offers generate meaningful customer responses.',
+    lead: 'I evaluate campaign performance using metrics such as:',
+    items: ['CTR', 'CPC', 'Landing Page Views', 'Add to Cart', 'Initiate Checkout', 'Purchases', 'CPA'],
+    note: 'The results help identify potential problems and determine the next optimization actions.',
+  },
+  {
+    id: 'stage-09',
+    num: '09',
+    title: 'Campaign Optimization',
+    intro: 'Improve campaign performance by evaluating different variables.',
+    lead: 'Optimization activities may include:',
+    items: [
+      'Testing new ad copy and hooks',
+      'Developing creative variations',
+      'Testing different formats',
+      'Reviewing audience performance',
+      'Exploring new advertising angles',
+      'Improving landing page experience',
+    ],
+    note: 'The objective is to improve campaign efficiency and conversion performance.',
+  },
+  {
+    id: 'stage-10',
+    num: '10',
+    title: 'Campaign Scaling',
+    intro: 'Increase advertising investment only when campaign performance and business operations support it.',
+    lead: 'Before scaling, evaluate:',
+    items: [
+      'Conversion consistency',
+      'CPA against target',
+      'ROAS and actual profitability',
+      'Tracking reliability',
+      'Creative performance',
+      'Sales capacity',
+    ],
+    note: 'Scaling decisions should be based on sufficient performance data, not isolated results.',
+  },
+  {
+    id: 'stage-11',
+    num: '11',
+    title: 'Reporting & Performance Analysis',
+    intro: 'Turn advertising data into clear business insights and actionable decisions.',
+    lead: 'Reporting may include:',
+    groups: [
+      {
+        title: 'Campaign Performance',
+        items: ['Advertising spend', 'Impressions and reach', 'CTR and CPC', 'Conversion volume', 'CPA and ROAS'],
+      },
+      {
+        title: 'Creative Performance',
+        items: ['Best-performing creatives', 'Effective advertising angles', 'Creative formats', 'Signs of creative fatigue'],
+      },
+      {
+        title: 'Business Performance',
+        items: ['Revenue', 'Customer acquisition costs', 'Estimated profit', 'Lead quality', 'Actual sales results'],
+      },
+    ],
+    note: 'Each report should explain what happened, why it matters, and what should happen next.',
+  },
+];
+
+const hierarchy = [
+  {
+    level: '01',
+    name: 'Campaign',
+    description: 'Defines the advertising objective and campaign settings.',
+  },
+  {
+    level: '02',
+    name: 'Ad Set',
+    description: 'Controls conversion settings, audience, budget, schedule, and placements.',
+  },
+  {
+    level: '03',
+    name: 'Ad',
+    description: 'Contains the creative, copy, headline, CTA, and destination.',
+  },
+];
+
+const sequence = ['Research', 'Plan', 'Setup', 'Tracking', 'Launch', 'Test', 'Optimize', 'Scale', 'Report'];
+---
+
+<section id="workflow" class="workflow">
+  <div class="wrap">
+    <div class="workflow-head">
+      <p class="eyebrow">My Meta Ads Workflow</p>
+      <h2>From research to reporting</h2>
+      <p class="sequence" aria-label="Workflow sequence">
+        {sequence.map((step, index) => (
+          <>
+            <span>{step}</span>
+            {index < sequence.length - 1 && <span class="arrow" aria-hidden="true">→</span>}
+          </>
+        ))}
+      </p>
+    </div>
+
+    <div class="workflow-list">
+      {stages.map((stage) => (
+        <article class="stage" id={stage.id}>
+          <div class="stage-marker" aria-hidden="true">{stage.num}</div>
+          <div class="stage-body">
+            <p class="stage-num">{stage.num}</p>
+            <h3>{stage.title}</h3>
+            <p class="stage-intro">{stage.intro}</p>
+
+            {stage.lead && <p class="stage-lead">{stage.lead}</p>}
+
+            {stage.items && (
+              <ul class="item-list">
+                {stage.items.map((item) => (
+                  <li>{item}</li>
+                ))}
+              </ul>
+            )}
+
+            {stage.id === 'stage-05' && (
+              <div class="hierarchy" aria-label="Campaign structure hierarchy">
+                {hierarchy.map((item, index) => (
+                  <>
+                    <div class="hierarchy-level">
+                      <p class="level-label">Level {item.level}</p>
+                      <h4>{item.name}</h4>
+                      <p>{item.description}</p>
+                    </div>
+                    {index < hierarchy.length - 1 && (
+                      <span class="hierarchy-arrow" aria-hidden="true">→</span>
+                    )}
+                  </>
+                ))}
+              </div>
+            )}
+
+            {stage.formats && (
+              <>
+                <p class="stage-lead">Creative formats may include:</p>
+                <ul class="item-list">
+                  {stage.formats.map((item) => (
+                    <li>{item}</li>
+                  ))}
+                </ul>
+                <p class="stage-lead">I also develop ad copy using a structured approach:</p>
+                <p class="copy-formula">
+                  {stage.formula?.map((token, index) => (
+                    <>
+                      <span>{token}</span>
+                      {stage.formula && index < stage.formula.length - 1 && (
+                        <span class="formula-arrow" aria-hidden="true">→</span>
+                      )}
+                    </>
+                  ))}
+                </p>
+              </>
+            )}
+
+            {stage.groups && (
+              <div class="report-groups">
+                {stage.groups.map((group) => (
+                  <div class="report-group">
+                    <h4>{group.title}</h4>
+                    <ul class="item-list single-column">
+                      {group.items.map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            )}
+
+            {stage.note && <p class="stage-note">{stage.note}</p>}
+          </div>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .workflow {
+    padding: 80px 0;
+    border-top: 1px solid #1f1f1f;
+  }
+
+  .wrap {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 48px;
+  }
+
+  .workflow-head { max-width: 800px; margin-bottom: 56px; }
+
+  h2 {
+    margin: 0 0 20px;
+    color: var(--text);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+    line-height: 32px;
+  }
+
+  .sequence {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .sequence .arrow { color: var(--cyan); }
+
+  .workflow-list {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+  }
+
+  .workflow-list::before {
+    position: absolute;
+    top: 20px;
+    bottom: 20px;
+    left: 19px;
+    width: 1px;
+    background: #1f1f1f;
+    content: '';
+  }
+
+  .stage {
+    position: relative;
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr);
+    gap: 28px;
+    scroll-margin-top: 96px;
+  }
+
+  .stage-marker {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    width: 40px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #1f1f1f;
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .stage-body { padding-top: 4px; }
+
+  .stage-num {
+    display: none;
+    margin-bottom: 8px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  .stage-body h3 {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+    line-height: 1.3;
+  }
+
+  .stage-intro {
+    max-width: 720px;
+    margin-bottom: 20px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .stage-lead {
+    margin: 20px 0 12px;
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .item-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .item-list li {
+    display: flex;
+    gap: 10px;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+
+  .item-list li::before {
+    flex-shrink: 0;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    content: '—';
+  }
+
+  .item-list.single-column { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+
+  .stage-note {
+    max-width: 720px;
+    margin-top: 16px;
+    padding-left: 14px;
+    border-left: 2px solid #1f1f1f;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .hierarchy {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+    align-items: stretch;
+    gap: 12px;
+    margin-top: 16px;
+  }
+
+  .hierarchy-level {
+    padding: 20px;
+    border: 1px solid #1f1f1f;
+    border-top: 2px solid var(--cyan);
+    background: var(--surface);
+  }
+
+  .hierarchy-level:nth-of-type(2) { border-top-color: var(--pink); }
+
+  .level-label {
+    margin-bottom: 8px;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .hierarchy-level h4 {
+    margin-bottom: 6px;
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+  .hierarchy-level p:last-child {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .hierarchy-arrow {
+    align-self: center;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 14px;
+  }
+
+  .copy-formula {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 16px 20px;
+    border: 1px solid #1f1f1f;
+    background: var(--surface);
+    color: var(--text);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .formula-arrow { color: var(--cyan); }
+
+  .report-groups {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 32px;
+    margin-top: 8px;
+  }
+
+  .report-group h4 {
+    margin-bottom: 10px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    h2 { font-size: 42px; line-height: 46px; letter-spacing: -1px; }
+  }
+
+  @media (max-width: 1023px) {
+    .hierarchy { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .hierarchy-arrow { justify-self: start; padding-left: 4px; transform: rotate(90deg); }
+    .report-groups { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  }
+
+  @media (max-width: 900px) {
+    .wrap { padding-inline: 24px; }
+  }
+
+  @media (max-width: 767px) {
+    .workflow { padding-block: 64px; }
+    .workflow-list { gap: 44px; }
+    .workflow-list::before { left: 15px; }
+    .stage { grid-template-columns: 32px minmax(0, 1fr); gap: 16px; }
+    .stage-marker { width: 32px; height: 32px; font-size: 10px; }
+    .stage-body h3 { font-size: 18px; }
+    .item-list { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  }
+</style>

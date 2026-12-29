@@ -1,0 +1,19 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WorkflowNavbar from '../../components/my-workflow/WorkflowNavbar.astro';
+import WorkflowHero from '../../components/my-workflow/WorkflowHero.astro';
+import WorkflowCategories from '../../components/my-workflow/WorkflowCategories.astro';
+import SiteFooter from '../../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="My Workflow — Rizal"
+  description="Explore how I approach, plan, and execute different digital marketing activities through structured workflows."
+>
+  <WorkflowNavbar />
+  <WorkflowHero />
+  <main>
+    <WorkflowCategories />
+  </main>
+  <SiteFooter />
+</BaseLayout>

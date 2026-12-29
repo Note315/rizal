@@ -1,0 +1,173 @@
+---
+const workflows = [
+  {
+    number: '01',
+    name: 'Meta Ads',
+    description: 'Campaign planning, account setup, tracking, creative production, testing, optimization, and reporting.',
+    href: '/my-workflow/meta-ads/',
+  },
+  {
+    number: '02',
+    name: 'Google Ads',
+    description: 'Search campaign structure, keyword planning, conversion tracking, ad copy testing, and budget optimization.',
+    href: '/my-workflow/google-ads/',
+  },
+  {
+    number: '03',
+    name: 'SEO & Local SEO',
+    description: 'Technical checks, keyword research, on-page optimization, local listings, and content planning.',
+    href: '/my-workflow/seo-local-seo/',
+  },
+  {
+    number: '04',
+    name: 'Website & WordPress',
+    description: 'Website setup, WordPress maintenance, performance checks, publishing, and ongoing improvements.',
+    href: '/my-workflow/website-wordpress/',
+  },
+  {
+    number: '05',
+    name: 'Content Marketing',
+    description: 'Editorial planning, audience-focused content, publishing consistency, and content performance review.',
+    href: '/my-workflow/content-marketing/',
+  },
+  {
+    number: '06',
+    name: 'GEO & AEO',
+    description: 'Content structure, answer-focused optimization, topical authority, and visibility across AI-powered search.',
+    href: '/my-workflow/geo-aeo/',
+  },
+  {
+    number: '07',
+    name: 'Social Media Marketing',
+    description: 'Content planning, channel management, creative direction, publishing schedules, and engagement review.',
+    href: '/my-workflow/social-media-marketing/',
+  },
+  {
+    number: '08',
+    name: 'Analytics & Reporting',
+    description: 'Tracking setup, performance dashboards, campaign measurement, and clear reporting for decision-making.',
+    href: '/my-workflow/analytics-reporting/',
+  },
+];
+---
+
+<section class="workflow-directory" aria-label="Workflow categories">
+  <div class="wrap">
+    <div class="workflow-grid">
+      {workflows.map((workflow) => (
+        <article class="workflow-card">
+          <div class="card-meta">
+            <span class="card-number">{workflow.number}</span>
+            <span class="card-arrow" aria-hidden="true">↗</span>
+          </div>
+          <h2 class="card-title">{workflow.name}</h2>
+          <p class="card-description">{workflow.description}</p>
+          <a href={workflow.href} class="workflow-link">
+            View Workflow
+            <span aria-hidden="true">→</span>
+          </a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .workflow-directory {
+    padding: 80px 0 96px;
+  }
+
+  .workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2px;
+  }
+
+  .workflow-card {
+    display: flex;
+    min-height: 236px;
+    flex-direction: column;
+    padding: 30px 28px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    transition: border-color 200ms ease-out, background 200ms ease-out;
+  }
+
+  .workflow-card:hover {
+    border-color: rgba(37, 244, 238, .32);
+    background: var(--surface2);
+  }
+
+  .card-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 18px;
+  }
+
+  .card-number {
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  .card-arrow {
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 14px;
+  }
+
+  .card-title {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 19px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+    line-height: 1.3;
+  }
+
+  .card-description {
+    margin-bottom: 26px;
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.7;
+  }
+
+  .workflow-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 200ms ease-out;
+  }
+
+  .workflow-link span {
+    color: var(--cyan);
+    transition: transform 200ms ease-out;
+  }
+
+  .workflow-link:hover { color: var(--cyan); }
+  .workflow-link:hover span { transform: translateX(4px); }
+
+  @media (max-width: 900px) {
+    .workflow-directory { padding: 64px 0 80px; }
+  }
+
+  @media (max-width: 767px) {
+    .workflow-grid { grid-template-columns: minmax(0, 1fr); }
+    .workflow-card { min-height: 0; padding: 26px 22px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .workflow-card,
+    .workflow-link,
+    .workflow-link span { transition: none; }
+    .workflow-link:hover span { transform: none; }
+  }
+</style>

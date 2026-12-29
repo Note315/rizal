@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WorkflowNavbar from '../../components/my-workflow/WorkflowNavbar.astro';
+import MetaAdsHero from '../../components/meta-ads/MetaAdsHero.astro';
+import MetaAdsApproach from '../../components/meta-ads/MetaAdsApproach.astro';
+import MetaAdsWorkflow from '../../components/meta-ads/MetaAdsWorkflow.astro';
+import MetaAdsAI from '../../components/meta-ads/MetaAdsAI.astro';
+import MetaAdsCaseStudy from '../../components/meta-ads/MetaAdsCaseStudy.astro';
+import MetaAdsCTA from '../../components/meta-ads/MetaAdsCTA.astro';
+import SiteFooter from '../../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Meta Ads Setup & Campaign Management — Rizal"
+  description="A structured Meta Ads workflow for planning, launching, testing, optimizing, scaling, and reporting advertising campaigns based on business objectives and measurable performance."
+>
+  <WorkflowNavbar />
+  <MetaAdsHero />
+  <main>
+    <MetaAdsApproach />
+    <MetaAdsWorkflow />
+    <MetaAdsAI />
+    <MetaAdsCaseStudy />
+    <MetaAdsCTA />
+  </main>
+  <SiteFooter />
+</BaseLayout>

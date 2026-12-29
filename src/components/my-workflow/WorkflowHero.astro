@@ -1,0 +1,50 @@
+<header class="workflow-hero">
+  <div class="wrap">
+    <p class="eyebrow">My Workflow</p>
+    <h1>My <span class="glitch">Workflow</span></h1>
+    <p class="hero-subtitle">
+      Explore how I approach, plan, and execute different digital marketing activities through structured workflows.
+    </p>
+  </div>
+</header>
+
+<style>
+  .workflow-hero {
+    padding: 144px 0 80px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .eyebrow {
+    margin-bottom: 20px;
+  }
+
+  h1 {
+    margin-bottom: 20px;
+    color: var(--text);
+    font-size: clamp(40px, 5vw, 64px);
+    font-weight: 700;
+    letter-spacing: -2px;
+    line-height: 1.05;
+  }
+
+  .glitch {
+    text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink);
+  }
+
+  .hero-subtitle {
+    max-width: 620px;
+    margin: 0;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  @media (max-width: 900px) {
+    .workflow-hero { padding: 112px 0 60px; }
+    h1 { font-size: 38px; letter-spacing: -1px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch { text-shadow: none; }
+  }
+</style>

@@ -1,0 +1,97 @@
+<section id="approach" class="approach">
+  <div class="wrap">
+    <div class="section-heading">
+      <p class="eyebrow">How I Approach Meta Advertising</p>
+      <h2>Every campaign starts with three key elements.</h2>
+    </div>
+
+    <div class="approach-grid">
+      <article>
+        <p class="approach-num">01</p>
+        <h3>Creative Strategy</h3>
+        <p>Develop relevant advertising messages, angles, and formats that connect with potential customers.</p>
+      </article>
+      <article>
+        <p class="approach-num">02</p>
+        <h3>Sales Process</h3>
+        <p>Understand how leads and potential customers move from initial interest to actual purchases.</p>
+      </article>
+      <article>
+        <p class="approach-num">03</p>
+        <h3>Platform Understanding</h3>
+        <p>Use Meta's advertising tools, campaign structure, audience controls, and optimization features effectively.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<style>
+  .approach {
+    padding: 80px 0;
+    border-top: 1px solid #1f1f1f;
+  }
+
+  .wrap {
+    max-width: 1200px;
+    margin-inline: auto;
+    padding-inline: 48px;
+  }
+
+  .section-heading { max-width: 672px; margin-bottom: 48px; }
+
+  h2 {
+    margin: 0;
+    color: var(--text);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+    line-height: 32px;
+  }
+
+  .approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 48px;
+  }
+
+  .approach-grid article {
+    padding-top: 20px;
+    border-top: 1px solid #1f1f1f;
+  }
+
+  .approach-num {
+    margin-bottom: 14px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  .approach-grid h3 {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 24px;
+  }
+
+  .approach-grid article > p:last-child {
+    color: var(--muted);
+    font-size: 13.5px;
+    line-height: 1.7;
+  }
+
+  @media (min-width: 768px) {
+    .section-heading h2 { font-size: 42px; line-height: 46px; letter-spacing: -1px; }
+  }
+
+  @media (max-width: 900px) {
+    .wrap { padding-inline: 24px; }
+    .approach-grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  }
+
+  @media (max-width: 767px) {
+    .approach { padding-block: 64px; }
+  }
+</style>

@@ -1,0 +1,133 @@
+---
+interface Props {
+  title: string;
+  intro: string;
+  body?: string;
+}
+
+const {
+  title,
+  intro,
+  body = `Detailed steps, deliverables, and process notes for ${title} will be added here later.`,
+} = Astro.props;
+---
+
+<main class="workflow-placeholder">
+  <div class="wrap">
+    <a href="/my-workflow/" class="back-link">
+      <span aria-hidden="true">←</span>
+      Back to My Workflow
+    </a>
+
+    <header class="placeholder-head">
+      <p class="eyebrow">My Workflow</p>
+      <h1>{title}</h1>
+      <p class="placeholder-intro">{intro}</p>
+    </header>
+
+    <section class="placeholder-panel" aria-label="Workflow content placeholder">
+      <p class="panel-label">Main Content</p>
+      <h2>Workflow content placeholder</h2>
+      <p>{body}</p>
+    </section>
+  </div>
+</main>
+
+<style>
+  .workflow-placeholder {
+    padding: 136px 0 96px;
+  }
+
+  .back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 40px;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 200ms ease-out;
+  }
+
+  .back-link span {
+    color: var(--cyan);
+    transition: transform 200ms ease-out;
+  }
+
+  .back-link:hover { color: var(--text); }
+  .back-link:hover span { transform: translateX(-4px); }
+
+  .placeholder-head {
+    max-width: 720px;
+    margin-bottom: 48px;
+  }
+
+  .eyebrow {
+    margin-bottom: 18px;
+  }
+
+  h1 {
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: clamp(38px, 5vw, 58px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.08;
+  }
+
+  .placeholder-intro {
+    margin: 0;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  .placeholder-panel {
+    max-width: 860px;
+    padding: 36px 32px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .panel-label {
+    margin-bottom: 12px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .placeholder-panel h2 {
+    margin-bottom: 12px;
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+  }
+
+  .placeholder-panel p:last-child {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  @media (max-width: 900px) {
+    .workflow-placeholder { padding: 104px 0 72px; }
+    .back-link { margin-bottom: 32px; }
+    h1 { font-size: 36px; letter-spacing: -1px; }
+    .placeholder-panel { padding: 28px 22px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .back-link,
+    .back-link span { transition: none; }
+    .back-link:hover span { transform: none; }
+  }
+</style>

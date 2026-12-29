@@ -25,6 +25,7 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
       <li><a href="/" aria-current="page">Home</a></li>
       <li><a href="/about">About</a></li>
       <li><a href="/services">Services</a></li>
+      <li><a href="/my-workflow/">My Workflow</a></li>
       <li><a href="/portfolio">Portfolio</a></li>
       <li><a href="/blog">Blog</a></li>
       <li><a href="/contact">Contact</a></li>
@@ -53,13 +54,13 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
     color: var(--text); text-decoration: none;
   }
   .nav-logo span { color: var(--cyan); }
-  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links { display: flex; gap: 24px; list-style: none; }
   .nav-links a {
     color: var(--muted); text-decoration: none; font-size: 14px;
     font-weight: 500; transition: color .2s;
   }
   .nav-links a:hover { color: var(--text); }
-  .nav-right { display: flex; align-items: center; gap: 32px; }
+  .nav-right { display: flex; align-items: center; gap: 24px; }
   .lang-switcher {
     display: flex; align-items: center;
     border: 1px solid var(--border); overflow: hidden;
@@ -85,6 +86,11 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
     white-space: nowrap;
   }
   .nav-cta:hover { opacity: .85; }
+
+  @media (max-width: 1023px) {
+    nav { padding-inline: 24px; }
+    .nav-links, .nav-right { gap: 16px; }
+  }
 
   @media (max-width: 900px) {
     nav { padding: 16px 24px; }

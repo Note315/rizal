@@ -1,0 +1,181 @@
+<header class="meta-hero">
+  <div class="wrap hero-layout">
+    <div class="hero-copy">
+      <p class="eyebrow">Meta Ads Workflow</p>
+      <h1>
+        <span>Meta Ads Setup &amp;</span><br />
+        <span class="glitch">Campaign Management</span>
+      </h1>
+      <p class="hero-subtitle">Build Better Campaigns Through a Structured Advertising Process</p>
+      <p class="hero-lead">
+        Effective advertising requires more than launching campaigns. It starts with understanding the
+        business, identifying the right audience, preparing reliable tracking, and creating relevant ad
+        creatives.
+      </p>
+      <p class="hero-lead">
+        I use a structured Meta Ads workflow to plan, launch, test, and optimize campaigns based on
+        business objectives and measurable performance.
+      </p>
+      <div class="hero-actions">
+        <a href="/contact" class="button-primary">Discuss Your Advertising Project</a>
+        <a href="#workflow" class="button-secondary">View the Workflow</a>
+      </div>
+    </div>
+
+    <aside class="hero-index" aria-label="Workflow stages">
+      <p class="index-label">Workflow at a Glance</p>
+      <ol class="index-list">
+        <li><a href="#stage-01"><span>01</span>Business Research &amp; Advertising Plan</a></li>
+        <li><a href="#stage-02"><span>02</span>Advertising Budget Planning</a></li>
+        <li><a href="#stage-03"><span>03</span>Meta Business Account Setup</a></li>
+        <li><a href="#stage-04"><span>04</span>Tracking &amp; Conversion Setup</a></li>
+        <li><a href="#stage-05"><span>05</span>Audience &amp; Campaign Structure</a></li>
+        <li><a href="#stage-06"><span>06</span>Ad Creative Production</a></li>
+        <li><a href="#stage-07"><span>07</span>Campaign Launch &amp; Quality Check</a></li>
+        <li><a href="#stage-08"><span>08</span>Testing &amp; Performance Evaluation</a></li>
+        <li><a href="#stage-09"><span>09</span>Campaign Optimization</a></li>
+        <li><a href="#stage-10"><span>10</span>Campaign Scaling</a></li>
+        <li><a href="#stage-11"><span>11</span>Reporting &amp; Performance Analysis</a></li>
+      </ol>
+    </aside>
+  </div>
+</header>
+
+<style>
+  .meta-hero {
+    padding: 144px 0 80px;
+    border-bottom: 1px solid #1f1f1f;
+  }
+
+  .hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+    align-items: start;
+    gap: 80px;
+  }
+
+  h1 {
+    margin-bottom: 24px;
+    color: var(--text);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 36px;
+  }
+
+  .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+
+  .hero-subtitle {
+    margin-bottom: 20px;
+    color: var(--cyan);
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .hero-lead {
+    max-width: 600px;
+    margin-bottom: 16px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .button-primary,
+  .button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: opacity 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+  }
+
+  .button-primary { background: var(--pink); color: #1e1e1e; }
+  .button-primary:hover { opacity: .85; }
+
+  .button-secondary {
+    border: 1px solid #1f1f1f;
+    color: var(--muted);
+  }
+
+  .button-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+
+  .hero-index {
+    border-left: 2px solid var(--cyan);
+    padding-left: 28px;
+  }
+
+  .index-label {
+    margin-bottom: 16px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    line-height: 16px;
+    text-transform: uppercase;
+  }
+
+  .index-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    list-style: none;
+  }
+
+  .index-list a {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid #1f1f1f;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 20px;
+    text-decoration: none;
+    transition: color 200ms ease-out;
+  }
+
+  .index-list li:last-child a { border-bottom: 0; }
+  .index-list a:hover { color: var(--text); }
+
+  .index-list a span {
+    flex-shrink: 0;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    h1 { font-size: 64px; line-height: 68px; letter-spacing: -2px; }
+  }
+
+  @media (max-width: 1023px) {
+    .hero-layout { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  }
+
+  @media (max-width: 900px) {
+    .meta-hero { padding-inline: 0; }
+    .wrap { padding-inline: 24px; }
+  }
+
+  @media (max-width: 767px) {
+    .meta-hero { padding-top: 120px; padding-bottom: 64px; }
+    .hero-index { padding-left: 20px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch { text-shadow: none; }
+  }
+</style>

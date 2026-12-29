@@ -1,0 +1,103 @@
+<section id="cta" class="meta-cta">
+  <div class="cta-content">
+    <p class="eyebrow">Let's Talk</p>
+    <h2>
+      <span>A Structured Approach to</span><br />
+      <span class="glitch">Better Advertising</span>
+    </h2>
+    <p class="cta-description">
+      From business research to campaign reporting, every stage should contribute to a clear business
+      objective.
+    </p>
+    <p class="cta-description">
+      Let's discuss how a structured Meta Ads strategy can support your business goals.
+    </p>
+    <div class="cta-actions">
+      <a href="/contact" class="button-primary">Let's Work Together</a>
+      <a href="/services" class="button-secondary">Explore Services</a>
+    </div>
+  </div>
+</section>
+
+<style>
+  .meta-cta {
+    padding: 96px 48px;
+    border-top: 1px solid #1f1f1f;
+    background: var(--surface);
+    text-align: center;
+    scroll-margin-top: 80px;
+  }
+
+  .cta-content { max-width: 640px; margin-inline: auto; }
+
+  .meta-cta :global(.eyebrow) { justify-content: center; }
+
+  h2 {
+    margin-bottom: 16px;
+    color: var(--text);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -.5px;
+    line-height: 32px;
+  }
+
+  .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+
+  .cta-description {
+    max-width: 560px;
+    margin: 0 auto 12px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .cta-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+  }
+
+  .button-primary,
+  .button-secondary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px 28px;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 20px;
+    text-decoration: none;
+    transition: opacity 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+  }
+
+  .button-primary { background: var(--pink); color: #1e1e1e; }
+  .button-primary:hover { opacity: .85; }
+
+  .button-secondary {
+    border: 1px solid #1f1f1f;
+    color: var(--muted);
+  }
+
+  .button-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+
+  @media (min-width: 768px) {
+    h2 { font-size: 42px; line-height: 46px; letter-spacing: -1px; }
+  }
+
+  @media (max-width: 900px) {
+    .meta-cta { padding-inline: 24px; }
+  }
+
+  @media (max-width: 480px) {
+    .meta-cta { padding-block: 72px; }
+    .cta-actions { flex-direction: column; }
+    .cta-actions a { width: 100%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .glitch { text-shadow: none; }
+  }
+</style>
