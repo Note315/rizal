@@ -1,10 +1,12 @@
 ---
 ---
 
-<section id="process">
-  <div class="wrap">
-    <p class="eyebrow">How I Work</p>
+<section id="process" class="home-section home-section--band">
+  <div class="home-glow home-glow--process" aria-hidden="true"></div>
+  <div class="wrap home-reveal">
+    <p class="eyebrow">06 / Process</p>
     <h2 class="section-title">A Simple Process From Planning to Execution</h2>
+    <p class="section-description">A clear, collaborative workflow that keeps projects organized from first discussion to final review.</p>
     <div class="steps">
       <article class="step">
         <div class="step-bg">01</div>
@@ -35,23 +37,33 @@
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
+  .section-description {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.75;
+    margin-top: 12px;
+    max-width: 560px;
   }
 
   .steps {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 2px;
-    margin-top: 48px;
+    gap: 12px;
+    margin-top: 40px;
   }
 
   .step {
     background: var(--surface);
     padding: 32px 24px;
+    border: 1px solid var(--border);
     position: relative;
     overflow: hidden;
+    transition: border-color .2s, background .2s;
+  }
+
+  .step:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
   }
 
   .step-bg {
@@ -97,5 +109,9 @@
 
   @media (max-width: 600px) {
     .steps { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .step { transition: none; }
   }
 </style>

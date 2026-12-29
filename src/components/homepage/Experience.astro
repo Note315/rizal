@@ -1,11 +1,12 @@
 ---
 ---
 
-<section id="experience">
-  <div class="wrap">
+<section id="experience" class="home-section home-section--divider">
+  <div class="wrap home-reveal">
     <div>
-      <p class="eyebrow">Experience &amp; Projects</p>
+      <p class="eyebrow">05 / Experience</p>
       <h2>Work That Reflects My Experience</h2>
+      <p class="section-description">Hands-on support across SEO, content, websites, and campaigns — with a practical focus on execution.</p>
       <p>I work on digital marketing projects involving websites, SEO, content, and online growth. My experience includes managing client accounts, coordinating marketing activities, and supporting businesses across different industries.</p>
       <a href="/portfolio" class="btn-outline">Explore My Projects</a>
     </div>
@@ -26,11 +27,6 @@
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
-  }
-
   .wrap {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -52,6 +48,12 @@
     margin-bottom: 16px;
   }
 
+  .section-description {
+    max-width: 520px;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
   .areas-label {
     font-size: 13px;
     text-transform: uppercase;
@@ -71,7 +73,14 @@
     font-size: 11px;
     color: var(--muted);
     border: 1px solid var(--border);
-    padding: 6px 12px;
+    background: var(--surface);
+    padding: 7px 12px;
+    transition: border-color .2s, color .2s;
+  }
+
+  .exp-tag:hover {
+    border-color: var(--accent);
+    color: var(--text);
   }
 
   @media (max-width: 900px) {

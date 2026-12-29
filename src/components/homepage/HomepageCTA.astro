@@ -1,25 +1,27 @@
 ---
 ---
 
-<section id="cta">
-  <p class="eyebrow">Ready?</p>
-  <h2>Ready to Move Your<br /><span class="glitch">Business Forward?</span></h2>
-  <p>Whether you need help improving your website, building your online presence, or managing your digital marketing activities, let's discuss how I can support your business.</p>
-  <div class="cta-actions">
-    <a href="mailto:hello@rizal.com" class="btn-pink">Let's Work Together</a>
-    <a href="mailto:hello@rizal.com" class="btn-outline">Contact Me</a>
+<section id="cta" class="home-section">
+  <div class="home-glow home-glow--cta" aria-hidden="true"></div>
+  <div class="cta-inner home-reveal">
+    <p class="eyebrow">09 / Ready?</p>
+    <h2>Ready to Move Your<br /><span class="glitch">Business Forward?</span></h2>
+    <p>Whether you need help improving your website, building your online presence, or managing your digital marketing activities, let's discuss how I can support your business.</p>
+    <div class="cta-actions">
+      <a href="mailto:hello@rizal.com" class="btn-pink">Let's Work Together</a>
+      <a href="mailto:hello@rizal.com" class="btn-outline">Contact Me</a>
+    </div>
   </div>
 </section>
 
 <style>
   section {
     text-align: center;
-    padding: 96px 48px;
+    padding: 112px 48px;
     background: var(--surface);
-    border-top: 1px solid var(--border);
   }
 
-  section :global(.eyebrow) {
+  .cta-inner :global(.eyebrow) {
     justify-content: center;
   }
 
@@ -30,7 +32,7 @@
     margin-bottom: 16px;
   }
 
-  section > p:not(.eyebrow) {
+  .cta-inner > p:not(.eyebrow) {
     color: var(--muted);
     font-size: 16px;
     max-width: 480px;
@@ -46,7 +48,11 @@
     flex-wrap: wrap;
   }
 
-  @media (max-width: 900px) {
+  @media (max-width: 1024px) {
+    section { padding: 88px 24px; }
+  }
+
+  @media (max-width: 640px) {
     section { padding: 64px 24px; }
   }
 </style>

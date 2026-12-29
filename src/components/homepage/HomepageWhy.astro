@@ -1,11 +1,11 @@
 ---
 ---
 
-<section id="why">
-  <div class="wrap">
+<section id="why" class="home-section home-section--divider">
+  <div class="wrap home-reveal">
     <div class="why-left">
-      <p class="eyebrow">Why Work With a Freelancer?</p>
-      <h2>Digital Marketing Support That Fits Your Business</h2>
+      <p class="eyebrow">04 / Why Me</p>
+      <h2>Why Work With a Freelancer?</h2>
       <p>You don't always need a full agency. Sometimes one dedicated person is enough.</p>
     </div>
 
@@ -22,11 +22,6 @@
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
-  }
-
   .wrap {
     display: grid;
     grid-template-columns: 1fr 2fr;
@@ -41,7 +36,7 @@
     line-height: 1.1;
   }
 
-  .why-left p {
+  .why-left p:not(.eyebrow) {
     color: var(--muted);
     font-size: 15px;
     margin-top: 16px;
@@ -51,26 +46,27 @@
   .why-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2px;
+    gap: 12px;
   }
 
   .why-card {
     background: var(--surface);
     padding: 28px 24px;
-    border-left: 2px solid transparent;
-    transition: border-color .2s, background .2s;
+    border: 1px solid var(--border);
+    transition: border-color .2s, background .2s, transform .2s;
   }
 
   .why-card:hover {
-    border-left-color: var(--cyan);
+    border-color: var(--accent);
     background: var(--surface2);
+    transform: translateY(-2px);
   }
 
   .why-tag {
     display: inline-block;
     font-family: var(--font-mono);
     font-size: 10px;
-    color: var(--text-mono);
+    color: var(--muted);
     letter-spacing: 1px;
     margin-bottom: 10px;
   }
@@ -92,7 +88,8 @@
     background: var(--surface);
     padding: 28px 24px;
     grid-column: span 2;
-    border-left: 2px solid var(--pink);
+    border: 1px solid var(--border);
+    border-left: 2px solid var(--accent);
   }
 
   .why-footer h3 {
@@ -107,5 +104,10 @@
     .wrap { grid-template-columns: 1fr; gap: 40px; }
     .why-grid { grid-template-columns: 1fr; }
     .why-footer { grid-column: 1; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .why-card { transition: none; }
+    .why-card:hover { transform: none; }
   }
 </style>

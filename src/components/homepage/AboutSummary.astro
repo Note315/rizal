@@ -1,11 +1,12 @@
 ---
 ---
 
-<section id="about">
-  <div class="wrap">
+<section id="about" class="home-section">
+  <div class="wrap home-reveal">
     <div>
-      <p class="eyebrow">About Me</p>
+      <p class="eyebrow">07 / About Me</p>
       <h2>A Little About Me</h2>
+      <p class="section-description">The person behind the work — practical, detail-oriented, and easy to collaborate with.</p>
       <p>I'm Rizal, a freelance digital marketer based in Indonesia, working with businesses locally and internationally.</p>
       <p>I have a background in English Literature and experience in digital marketing project management. My work involves managing client accounts, coordinating marketing activities, and supporting projects across SEO, website management, content marketing, and digital strategy.</p>
       <p>I enjoy combining content, technology, and data to help businesses improve their online presence and connect with the right audience.</p>
@@ -29,11 +30,6 @@
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
-  }
-
   .wrap {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -55,11 +51,23 @@
     margin-bottom: 16px;
   }
 
+  .section-description {
+    max-width: 460px;
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
   .about-card {
     background: var(--surface);
     border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
     padding: 36px;
-    border-left: 3px solid var(--cyan);
+    transition: border-color .2s, background .2s;
+  }
+
+  .about-card:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
   }
 
   .about-name {

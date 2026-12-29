@@ -1,9 +1,9 @@
 ---
 ---
 
-<section id="services">
-  <div class="wrap">
-    <p class="eyebrow">Services</p>
+<section id="services" class="home-section">
+  <div class="wrap home-reveal">
+    <p class="eyebrow">03 / Services</p>
     <h2 class="section-title">Digital Marketing Services</h2>
     <p class="section-description">Practical digital marketing support to help your business build visibility, attract potential customers, and improve its online presence.</p>
 
@@ -19,11 +19,6 @@
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
-  }
-
   .section-description {
     color: var(--muted);
     font-size: 15px;
@@ -34,18 +29,22 @@
   .services-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 2px;
-    margin-top: 48px;
+    gap: 12px;
+    margin-top: 40px;
   }
 
   .service-card {
     background: var(--surface);
     padding: 32px 28px;
-    border-top: 2px solid transparent;
-    transition: border-color .2s, background .2s;
+    border: 1px solid var(--border);
+    transition: border-color .2s, background .2s, transform .2s;
   }
 
-  .service-card:hover { border-color: var(--accent); background: var(--surface2); }
+  .service-card:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
+    transform: translateY(-2px);
+  }
 
   .service-card h3 {
     font-size: 17px;
@@ -69,5 +68,10 @@
 
   @media (max-width: 900px) {
     .services-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .service-card { transition: none; }
+    .service-card:hover { transform: none; }
   }
 </style>

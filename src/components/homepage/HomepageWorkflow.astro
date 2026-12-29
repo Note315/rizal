@@ -2,11 +2,12 @@
 import { workflows } from '../../data/workflows';
 ---
 
-<section id="workflow">
-  <div class="wrap">
+<section id="workflow" class="home-section home-section--band">
+  <div class="home-glow home-glow--workflow" aria-hidden="true"></div>
+  <div class="wrap home-reveal">
     <div class="workflow-head">
       <div>
-        <p class="eyebrow">My Workflow</p>
+        <p class="eyebrow">02 / My Workflow</p>
         <h2 class="section-title">Structured Workflows for Every Service</h2>
       </div>
       <p class="workflow-intro">
@@ -32,11 +33,6 @@ import { workflows } from '../../data/workflows';
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
-  }
-
   .workflow-head {
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
@@ -55,7 +51,7 @@ import { workflows } from '../../data/workflows';
   .workflow-grid {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 2px;
+    gap: 12px;
   }
 
   .workflow-card {
@@ -64,15 +60,15 @@ import { workflows } from '../../data/workflows';
     flex-direction: column;
     padding: 24px 22px;
     border: 1px solid var(--border);
-    border-top: 2px solid var(--border);
     background: var(--surface);
     text-decoration: none;
-    transition: border-color 200ms ease-out, background 200ms ease-out;
+    transition: border-color 200ms ease-out, background 200ms ease-out, transform 200ms ease-out;
   }
 
   .workflow-card:hover {
     border-color: var(--accent);
     background: var(--surface2);
+    transform: translateY(-2px);
   }
 
   .workflow-number {
@@ -131,7 +127,6 @@ import { workflows } from '../../data/workflows';
   }
 
   @media (max-width: 600px) {
-    section { padding: 72px 0; }
     .workflow-grid { grid-template-columns: minmax(0, 1fr); }
     .workflow-card { min-height: 0; }
   }
@@ -140,6 +135,7 @@ import { workflows } from '../../data/workflows';
     .workflow-card,
     .workflow-link,
     .workflow-link span { transition: none; }
+    .workflow-card:hover { transform: none; }
     .workflow-card:hover .workflow-link span { transform: none; }
   }
 </style>

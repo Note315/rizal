@@ -1,10 +1,11 @@
 ---
 ---
 
-<section id="faq">
-  <div class="wrap">
-    <p class="eyebrow">FAQ</p>
+<section id="faq" class="home-section home-section--divider">
+  <div class="wrap home-reveal">
+    <p class="eyebrow">08 / FAQ</p>
     <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-description">Quick answers about how I work, who I support, and how to get started.</p>
     <div class="faq-grid">
       <article class="faq-card"><h3>Do you work with international clients?</h3><p>Yes. I'm based in Indonesia and available to work with clients worldwide. I'm comfortable communicating in English and collaborating with remote teams.</p></article>
       <article class="faq-card"><h3>What types of businesses do you work with?</h3><p>I can support startups, small and medium-sized businesses, B2B companies, and growing businesses that need help with their digital marketing.</p></article>
@@ -17,22 +18,31 @@
 </section>
 
 <style>
-  section {
-    padding: 96px 0;
-    border-top: 1px solid var(--border);
+  .section-description {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.75;
+    margin-top: 12px;
+    max-width: 560px;
   }
 
   .faq-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 2px;
-    margin-top: 48px;
+    gap: 12px;
+    margin-top: 40px;
   }
 
   .faq-card {
     background: var(--surface);
     padding: 28px;
-    border-top: 1px solid var(--border);
+    border: 1px solid var(--border);
+    transition: border-color .2s, background .2s;
+  }
+
+  .faq-card:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
   }
 
   .faq-card h3 {
@@ -49,5 +59,9 @@
 
   @media (max-width: 900px) {
     .faq-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .faq-card { transition: none; }
   }
 </style>
