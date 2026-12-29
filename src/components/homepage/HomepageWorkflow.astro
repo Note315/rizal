@@ -1,0 +1,145 @@
+---
+import { workflows } from '../../data/workflows';
+---
+
+<section id="workflow">
+  <div class="wrap">
+    <div class="workflow-head">
+      <div>
+        <p class="eyebrow">My Workflow</p>
+        <h2 class="section-title">Structured Workflows for Every Service</h2>
+      </div>
+      <p class="workflow-intro">
+        Explore how I approach, plan, and execute different digital marketing activities through structured workflows.
+      </p>
+    </div>
+
+    <div class="workflow-grid">
+      {workflows.map((workflow) => (
+        <a href={workflow.href} class="workflow-card">
+          <span class="workflow-number">{workflow.number}</span>
+          <h3>{workflow.name}</h3>
+          <span class="workflow-link">
+            View Workflow
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
+      ))}
+    </div>
+
+    <a href="/my-workflow/" class="btn-outline workflow-cta">Explore My Workflow</a>
+  </div>
+</section>
+
+<style>
+  section {
+    padding: 96px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .workflow-head {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+    align-items: end;
+    gap: 64px;
+    margin-bottom: 40px;
+  }
+
+  .workflow-intro {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.75;
+  }
+
+  .workflow-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 2px;
+  }
+
+  .workflow-card {
+    display: flex;
+    min-height: 142px;
+    flex-direction: column;
+    padding: 24px 22px;
+    border: 1px solid var(--border);
+    border-top: 2px solid var(--border);
+    background: var(--surface);
+    text-decoration: none;
+    transition: border-color 200ms ease-out, background 200ms ease-out;
+  }
+
+  .workflow-card:hover {
+    border-top-color: var(--cyan);
+    background: var(--surface2);
+  }
+
+  .workflow-number {
+    margin-bottom: 14px;
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+
+  .workflow-card h3 {
+    margin-bottom: 18px;
+    color: var(--text);
+    font-size: 14.5px;
+    font-weight: 700;
+    letter-spacing: -.2px;
+    line-height: 1.35;
+  }
+
+  .workflow-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    transition: color 200ms ease-out;
+  }
+
+  .workflow-link span {
+    color: var(--cyan);
+    transition: transform 200ms ease-out;
+  }
+
+  .workflow-card:hover .workflow-link { color: var(--text); }
+  .workflow-card:hover .workflow-link span { transform: translateX(4px); }
+
+  .workflow-cta {
+    margin-top: 32px;
+  }
+
+  @media (max-width: 900px) {
+    .workflow-head {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 16px;
+    }
+
+    .workflow-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 600px) {
+    section { padding: 72px 0; }
+    .workflow-grid { grid-template-columns: minmax(0, 1fr); }
+    .workflow-card { min-height: 0; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .workflow-card,
+    .workflow-link,
+    .workflow-link span { transition: none; }
+    .workflow-card:hover .workflow-link span { transform: none; }
+  }
+</style>
