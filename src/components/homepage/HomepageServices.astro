@@ -42,10 +42,10 @@
     background: var(--surface);
     padding: 32px 28px;
     border-top: 2px solid transparent;
-    transition: border-color .2s;
+    transition: border-color .2s, background .2s;
   }
 
-  .service-card:hover { border-top-color: var(--cyan); }
+  .service-card:hover { border-color: var(--accent); background: var(--surface2); }
 
   .service-card h3 {
     font-size: 17px;
@@ -62,7 +62,7 @@
   .svc-num {
     font-family: var(--font-mono);
     font-size: 10px;
-    color: var(--muted);
+    color: var(--text-mono);
     letter-spacing: 1px;
     margin-bottom: 16px;
   }

@@ -50,7 +50,7 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
     justify-content: space-between;
     padding: 18px 48px;
     border-bottom: 1px solid var(--border);
-    background: rgba(1, 1, 1, .88);
+    background: rgba(9, 9, 11, .92);
     backdrop-filter: blur(16px);
   }
 
@@ -100,7 +100,7 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
   }
 
   .lang-btn:hover { color: var(--text); }
-  .lang-btn.active { background: var(--cyan); color: #000; }
+  .lang-btn.active { background: var(--cyan); color: #09090B; }
   .lang-btn:disabled { opacity: .45; cursor: not-allowed; }
   .lang-btn:disabled:hover { color: var(--muted); }
   .lang-divider { width: 1px; height: 20px; background: var(--border); }
@@ -108,15 +108,15 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
   .nav-cta {
     padding: 10px 22px;
     background: var(--pink);
-    color: #1e1e1e;
+    color: #09090B;
     font-size: 14px;
     font-weight: 700;
     text-decoration: none;
-    transition: opacity .2s;
+    transition: background .2s;
     white-space: nowrap;
   }
 
-  .nav-cta:hover { opacity: .85; }
+  .nav-cta:hover { background: var(--accent-hover); opacity: 1; }
 
   @media (max-width: 1023px) {
     .services-nav { padding-inline: 24px; }

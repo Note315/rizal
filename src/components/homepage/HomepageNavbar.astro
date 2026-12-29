@@ -46,7 +46,7 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
     display: flex; align-items: center; justify-content: space-between;
     padding: 18px 48px;
     border-bottom: 1px solid var(--border);
-    background: rgba(1,1,1,0.88);
+    background: rgba(9, 9, 11, .92);
     backdrop-filter: blur(16px);
   }
   .nav-logo {
@@ -76,18 +76,18 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
     text-decoration: none;
   }
   .lang-btn:hover { color: var(--text); }
-  .lang-btn.active { background: var(--cyan); color: #000; }
+  .lang-btn.active { background: var(--cyan); color: #09090B; }
   .lang-btn:disabled { opacity: .45; cursor: not-allowed; }
   .lang-btn:disabled:hover { color: var(--muted); }
   .lang-divider { width: 1px; height: 20px; background: var(--border); }
   .nav-cta {
-    background: var(--pink); color: #fff;
+    background: var(--pink); color: #09090B;
     padding: 10px 22px; font-family: var(--font-sans);
     font-size: 14px; font-weight: 700;
-    text-decoration: none; transition: opacity .2s;
+    text-decoration: none; transition: background .2s;
     white-space: nowrap;
   }
-  .nav-cta:hover { opacity: .85; }
+  .nav-cta:hover { background: var(--accent-hover); opacity: 1; }
 
   @media (max-width: 1023px) {
     nav { padding-inline: 24px; }

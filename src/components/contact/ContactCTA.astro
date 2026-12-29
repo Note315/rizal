@@ -24,8 +24,8 @@
 <style>
   .contact-cta {
     padding: 96px 48px;
-    border-top: 1px solid #1f1f1f;
-    background: #121212;
+    border-top: 1px solid #27272A;
+    background: #121215;
     text-align: center;
     scroll-margin-top: 80px;
   }
@@ -38,7 +38,7 @@
     justify-content: center;
     gap: 8px;
     margin-bottom: 20px;
-    color: var(--cyan);
+    color: var(--text-mono);
     font-family: var(--font-mono);
     font-size: 11px;
     font-weight: 700;
@@ -58,7 +58,7 @@
     line-height: 32px;
   }
 
-  .glitch { text-shadow: -2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55; }
+  .glitch { text-shadow: -2px -2px 0 rgba(16, 185, 129, .5), 2px 2px 0 rgba(16, 185, 129, .2); }
   .cta-description { margin-bottom: 36px; color: var(--muted); font-size: 16px; line-height: 28px; }
   .cta-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px; }
 
@@ -71,13 +71,13 @@
     font-weight: 700;
     line-height: 20px;
     text-decoration: none;
-    transition: opacity 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+    transition: background 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
   }
 
-  .button-primary { background: var(--pink); color: #1e1e1e; }
-  .button-primary:hover { opacity: .85; }
-  .button-secondary { border: 1px solid #1f1f1f; color: var(--muted); }
-  .button-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+  .button-primary { background: var(--pink); color: #09090B; }
+  .button-primary:hover { background: var(--accent-hover); opacity: 1; }
+  .button-secondary { border: 1px solid #27272A; color: var(--text); }
+  .button-secondary:hover { border-color: var(--text); color: var(--text); }
 
   @media (min-width: 768px) {
     h2 { font-size: 42px; line-height: 46px; letter-spacing: -1px; }

@@ -89,7 +89,7 @@
     max-width: 1200px;
     margin-inline: auto;
     padding: 144px 48px 80px;
-    border-bottom: 1px solid #1f1f1f;
+    border-bottom: 1px solid #27272A;
   }
 
   .eyebrow {
@@ -97,7 +97,7 @@
     align-items: center;
     gap: 8px;
     margin-bottom: 20px;
-    color: var(--cyan);
+    color: var(--text-mono);
     font-family: var(--font-mono);
     font-size: 11px;
     font-weight: 700;
@@ -117,14 +117,14 @@
     line-height: 36px;
   }
 
-  .glitch { text-shadow: -2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55; }
+  .glitch { text-shadow: -2px -2px 0 rgba(16, 185, 129, .5), 2px 2px 0 rgba(16, 185, 129, .2); }
   .blog-intro-lead { max-width: 512px; margin-bottom: 16px; color: var(--muted); font-size: 16px; line-height: 28px; }
   .blog-intro-support { max-width: 512px; color: var(--muted); font-size: 14px; line-height: 24px; }
 
   .topic-panel {
     padding: 32px;
-    border: 1px solid #1f1f1f;
-    background: #121212;
+    border: 1px solid #27272A;
+    background: #121215;
   }
 
   .topic-heading {
@@ -142,8 +142,8 @@
 
   .topic-button {
     padding: 8px 14px;
-    border: 1px solid #1f1f1f;
-    background: #010101;
+    border: 1px solid #27272A;
+    background: #09090B;
     color: var(--muted);
     cursor: pointer;
     font-family: var(--font-mono);
@@ -154,7 +154,7 @@
   }
 
   .topic-button:hover { border-color: var(--cyan); color: var(--text); }
-  .topic-button.is-active { border-color: var(--cyan); background: var(--cyan); color: #000; }
+  .topic-button.is-active { border-color: var(--cyan); background: var(--cyan); color: #09090B; }
 
   @media (min-width: 768px) {
     h1 { font-size: 64px; line-height: 68px; letter-spacing: -2px; }

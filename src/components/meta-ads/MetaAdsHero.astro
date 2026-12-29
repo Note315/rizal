@@ -44,7 +44,7 @@
 <style>
   .meta-hero {
     padding: 144px 0 80px;
-    border-bottom: 1px solid #1f1f1f;
+    border-bottom: 1px solid #27272A;
   }
 
   .hero-layout {
@@ -63,7 +63,7 @@
     line-height: 36px;
   }
 
-  .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+  .glitch { text-shadow: -2px -2px 0 rgba(16, 185, 129, .5), 2px 2px 0 rgba(16, 185, 129, .2); }
 
   .hero-subtitle {
     margin-bottom: 20px;
@@ -97,18 +97,18 @@
     font-size: 15px;
     font-weight: 700;
     text-decoration: none;
-    transition: opacity 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+    transition: background 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
   }
 
-  .button-primary { background: var(--pink); color: #1e1e1e; }
-  .button-primary:hover { opacity: .85; }
+  .button-primary { background: var(--pink); color: #09090B; }
+  .button-primary:hover { background: var(--accent-hover); opacity: 1; }
 
   .button-secondary {
-    border: 1px solid #1f1f1f;
-    color: var(--muted);
+    border: 1px solid #27272A;
+    color: var(--text);
   }
 
-  .button-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+  .button-secondary:hover { border-color: var(--text); color: var(--text); }
 
   .hero-index {
     border-left: 2px solid var(--cyan);
@@ -138,7 +138,7 @@
     align-items: baseline;
     gap: 12px;
     padding: 7px 0;
-    border-bottom: 1px solid #1f1f1f;
+    border-bottom: 1px solid #27272A;
     color: var(--muted);
     font-size: 13px;
     line-height: 20px;

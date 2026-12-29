@@ -62,7 +62,7 @@
   .eyebrow {
     display: inline-flex; align-items: center; gap: 8px;
     font-family: var(--font-mono); font-size: 11px;
-    color: var(--cyan); letter-spacing: 1.5px;
+    color: var(--text-mono); letter-spacing: 1.5px;
     text-transform: uppercase; margin-bottom: 20px;
   }
   .eyebrow::before {
@@ -75,7 +75,7 @@
   }
   .glitch {
     display: block;
-    text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink);
+    text-shadow: -2px -2px 0 rgba(16, 185, 129, .5), 2px 2px 0 rgba(16, 185, 129, .2);
   }
   .hero-sub {
     font-size: 16px; color: var(--muted);
@@ -84,18 +84,18 @@
   .hero-sub strong { color: var(--text); font-weight: 500; }
   .hero-actions { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
   .btn-pink {
-    background: var(--pink); color: #fff;
+    background: var(--pink); color: #09090B;
     padding: 14px 28px; font-family: var(--font-sans);
     font-size: 15px; font-weight: 700;
-    text-decoration: none; transition: opacity .2s;
+    text-decoration: none; transition: background .2s;
   }
-  .btn-pink:hover { opacity: .85; }
+  .btn-pink:hover { background: var(--accent-hover); opacity: 1; }
   .btn-outline {
-    border: 1px solid var(--border); color: var(--muted);
+    border: 1px solid var(--border); color: var(--text);
     padding: 13px 28px; font-size: 15px; font-weight: 500;
     text-decoration: none; transition: border-color .2s, color .2s;
   }
-  .btn-outline:hover { border-color: var(--cyan); color: var(--cyan); }
+  .btn-outline:hover { border-color: var(--text); color: var(--text); }
 
   .hero-right { display: flex; flex-direction: column; gap: 2px; position: relative; z-index: 1; }
   .stat-card {
@@ -103,7 +103,7 @@
     padding: 22px 26px; display: flex; align-items: flex-start;
     gap: 18px; transition: border-color .2s;
   }
-  .stat-card:hover { border-color: rgba(37,244,238,0.25); }
+  .stat-card:hover { border-color: rgba(16, 185, 129, .35); border-left-color: var(--accent); }
   .stat-card:nth-child(1) { border-left: 3px solid var(--cyan); }
   .stat-card:nth-child(2) { border-left: 3px solid var(--pink); }
   .stat-card:nth-child(3) { border-left: 3px solid var(--cyan); }

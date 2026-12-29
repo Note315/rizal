@@ -39,7 +39,7 @@
     letter-spacing: -1px;
   }
 
-  .about-cta .glitch { text-shadow: -2px -2px 0 var(--cyan), 2px 2px 0 var(--pink); }
+  .about-cta .glitch { text-shadow: -2px -2px 0 rgba(16, 185, 129, .5), 2px 2px 0 rgba(16, 185, 129, .2); }
 
   .cta-description {
     margin-bottom: 36px;
@@ -50,11 +50,11 @@
 
   .cta-actions { display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; }
   .button-primary,
-  .button-secondary { display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 15px; font-weight: 700; text-decoration: none; transition: opacity 150ms ease-out, color 200ms ease-out, border-color 200ms ease-out; }
-  .button-primary { background: var(--pink); color: #1e1e1e; }
-  .button-primary:hover { opacity: .85; }
-  .button-secondary { border: 1px solid #1f1f1f; background: transparent; color: var(--muted); }
-  .button-secondary:hover { border-color: var(--cyan); color: var(--cyan); }
+  .button-secondary { display: inline-flex; align-items: center; justify-content: center; padding: 14px 28px; font-size: 15px; font-weight: 700; text-decoration: none; transition: background 150ms ease-out, color 200ms ease-out, border-color 200ms ease-out; }
+  .button-primary { background: var(--pink); color: #09090B; }
+  .button-primary:hover { background: var(--accent-hover); opacity: 1; }
+  .button-secondary { border: 1px solid #27272A; background: transparent; color: var(--text); }
+  .button-secondary:hover { border-color: var(--text); color: var(--text); }
 
   @media (max-width: 767px) {
     .about-cta { padding-block: 80px; }

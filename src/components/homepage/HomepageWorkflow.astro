@@ -71,13 +71,13 @@ import { workflows } from '../../data/workflows';
   }
 
   .workflow-card:hover {
-    border-top-color: var(--cyan);
+    border-color: var(--accent);
     background: var(--surface2);
   }
 
   .workflow-number {
     margin-bottom: 14px;
-    color: var(--cyan);
+    color: var(--text-mono);
     font-family: var(--font-mono);
     font-size: 10px;
     font-weight: 700;
@@ -112,7 +112,7 @@ import { workflows } from '../../data/workflows';
     transition: transform 200ms ease-out;
   }
 
-  .workflow-card:hover .workflow-link { color: var(--text); }
+  .workflow-card:hover .workflow-link { color: var(--accent); }
   .workflow-card:hover .workflow-link span { transform: translateX(4px); }
 
   .workflow-cta {

@@ -21,7 +21,7 @@
     max-width: 1200px;
     margin-inline: auto;
     padding: 144px 48px 80px;
-    border-bottom: 1px solid #1f1f1f;
+    border-bottom: 1px solid #27272A;
   }
 
   .eyebrow {
@@ -29,7 +29,7 @@
     align-items: center;
     gap: 8px;
     margin-bottom: 20px;
-    color: var(--cyan);
+    color: var(--text-mono);
     font-family: var(--font-mono);
     font-size: 11px;
     font-weight: 700;
@@ -50,7 +50,7 @@
     line-height: 36px;
   }
 
-  .glitch { text-shadow: -2px -2px 0 #25f4ee, 2px 2px 0 #fe2c55; }
+  .glitch { text-shadow: -2px -2px 0 rgba(16, 185, 129, .5), 2px 2px 0 rgba(16, 185, 129, .2); }
 
   .portfolio-intro {
     max-width: 672px;
@@ -69,11 +69,11 @@
     font-weight: 700;
     line-height: 20px;
     text-decoration: none;
-    transition: opacity 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
+    transition: background 150ms ease-out, border-color 200ms ease-out, color 200ms ease-out;
   }
 
-  .portfolio-button-primary { background: var(--pink); color: #1e1e1e; }
-  .portfolio-button-primary:hover { opacity: .85; }
+  .portfolio-button-primary { background: var(--pink); color: #09090B; }
+  .portfolio-button-primary:hover { background: var(--accent-hover); opacity: 1; }
 
   @media (min-width: 768px) {
     h1 { font-size: 64px; line-height: 68px; letter-spacing: -2px; }

@@ -167,8 +167,8 @@
 
   .inquiry-form-panel,
   .contact-channels {
-    border: 1px solid #1f1f1f;
-    background: #121212;
+    border: 1px solid #27272A;
+    background: #121215;
   }
 
   .inquiry-form-panel { padding: 40px; }
@@ -178,7 +178,7 @@
     align-items: center;
     gap: 8px;
     margin-bottom: 12px;
-    color: var(--cyan);
+    color: var(--text-mono);
     font-family: var(--font-mono);
     font-size: 11px;
     font-weight: 700;
@@ -222,10 +222,10 @@
   .field textarea {
     width: 100%;
     min-width: 0;
-    border: 1px solid #1f1f1f;
+    border: 1px solid #27272A;
     border-radius: 0;
     outline: none;
-    background: #010101;
+    background: #09090B;
     color: var(--text);
     font-family: var(--font-sans);
     font-size: 14px;
@@ -234,7 +234,7 @@
   }
 
   .field input::placeholder,
-  .field textarea::placeholder { color: #777; opacity: 1; }
+  .field textarea::placeholder { color: #71717A; opacity: 1; }
 
   .field input:focus,
   .field select:focus,
@@ -262,16 +262,16 @@
     border: 0;
     border-radius: 0;
     background: var(--pink);
-    color: #1e1e1e;
+    color: #09090B;
     cursor: pointer;
     font-family: var(--font-sans);
     font-size: 15px;
     font-weight: 700;
     line-height: 20px;
-    transition: opacity 150ms ease-out;
+    transition: background 150ms ease-out;
   }
 
-  .form-actions button:hover { opacity: .85; }
+  .form-actions button:hover { background: var(--accent-hover); opacity: 1; }
   .form-status { color: var(--cyan); font-family: var(--font-mono); font-size: 11px; font-weight: 700; line-height: 16px; }
   .form-status[hidden] { display: none; }
 
@@ -295,7 +295,7 @@
 
   .channels-heading { color: var(--cyan); }
   .contact-channels ul { display: flex; flex-direction: column; gap: 16px; list-style: none; }
-  .contact-channels li { padding-bottom: 16px; border-bottom: 1px solid #1f1f1f; }
+  .contact-channels li { padding-bottom: 16px; border-bottom: 1px solid #27272A; }
   .contact-channels li:last-child { padding-bottom: 0; border-bottom: 0; }
 
   .contact-channels li > span:first-child {
@@ -329,8 +329,8 @@
     align-items: flex-start;
     gap: 16px;
     padding: 24px;
-    border: 1px solid #1f1f1f;
-    background: #121212;
+    border: 1px solid #27272A;
+    background: #121215;
   }
 
   .step-number {
