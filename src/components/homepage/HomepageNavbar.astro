@@ -33,7 +33,7 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
     <div class="lang-switcher" role="group" aria-label="Language switcher">
       <a href="/" class="lang-btn active" title="English" aria-current="page">EN</a>
       <div class="lang-divider" aria-hidden="true"></div>
-      <a href="/id/" class="lang-btn" title="Bahasa Indonesia">ID</a>
+      <button type="button" class="lang-btn" disabled aria-label="Bahasa Indonesia — coming soon" title="Bahasa Indonesia — coming soon">ID</button>
     </div>
     <a href="#cta" class="nav-cta">Let's Work Together</a>
   </div>
@@ -77,6 +77,8 @@ import MobileNavBehavior from '../shared/MobileNavBehavior.astro';
   }
   .lang-btn:hover { color: var(--text); }
   .lang-btn.active { background: var(--cyan); color: #000; }
+  .lang-btn:disabled { opacity: .45; cursor: not-allowed; }
+  .lang-btn:disabled:hover { color: var(--muted); }
   .lang-divider { width: 1px; height: 20px; background: var(--border); }
   .nav-cta {
     background: var(--pink); color: #fff;
