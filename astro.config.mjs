@@ -2,8 +2,4 @@
 import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
-export default defineConfig({
-  sitemap: {
-    hostname: 'https://rizalfreelance.vercel.app',
-  },
-});
+export default defineConfig({});
