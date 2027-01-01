@@ -1,5 +1,42 @@
 ---
-import { workflows } from '../../data/workflows';
+const categories = [
+  {
+    number: '01',
+    name: 'Performance Marketing',
+    description: 'Paid campaigns planned, tracked, and optimized for measurable results.',
+    items: ['Meta Ads', 'Google Ads', 'Campaign Strategy', 'Conversion Tracking', 'Campaign Optimization'],
+  },
+  {
+    number: '02',
+    name: 'Search Marketing',
+    description: 'Build visibility across organic, local, technical, and AI-powered search.',
+    items: ['SEO', 'Local SEO', 'Technical SEO', 'GEO & AEO', 'Search Performance Analysis'],
+  },
+  {
+    number: '03',
+    name: 'Content & Inbound Marketing',
+    description: 'Audience-focused content that attracts, informs, and converts.',
+    items: ['Content Strategy', 'SEO Content Writing', 'Website Copywriting', 'Content Planning', 'Content Optimization'],
+  },
+  {
+    number: '04',
+    name: 'Social Media & Community Marketing',
+    description: 'Consistent channel management and genuine audience engagement.',
+    items: ['Organic Social Media', 'Social Media Strategy', 'Content Management', 'Community Engagement'],
+  },
+  {
+    number: '05',
+    name: 'CRM & Lifecycle Marketing',
+    description: 'Nurture leads and retain customers through structured email journeys.',
+    items: ['Email Marketing', 'Newsletter Campaigns', 'Customer Segmentation', 'Lifecycle Campaign Planning'],
+  },
+  {
+    number: '06',
+    name: 'Website & Marketing Analytics',
+    description: 'Reliable tracking, optimization, and reporting for clearer decisions.',
+    items: ['WordPress Management', 'Landing Page Optimization', 'GA4', 'Google Tag Manager', 'Looker Studio', 'Performance Reporting'],
+  },
+];
 ---
 
 <section id="workflow" class="home-section home-section--band">
@@ -8,7 +45,7 @@ import { workflows } from '../../data/workflows';
     <div class="workflow-head">
       <div>
         <p class="eyebrow">02 / My Workflow</p>
-        <h2 class="section-title">Structured Workflows for Every Service</h2>
+        <h2 class="section-title">Structured Workflows for Every Marketing Function</h2>
       </div>
       <p class="workflow-intro">
         Explore how I approach, plan, and execute different digital marketing activities through structured workflows.
@@ -16,15 +53,15 @@ import { workflows } from '../../data/workflows';
     </div>
 
     <div class="workflow-grid">
-      {workflows.map((workflow) => (
-        <a href={workflow.href} class="workflow-card">
-          <span class="workflow-number">{workflow.number}</span>
-          <h3>{workflow.name}</h3>
-          <span class="workflow-link">
-            View Workflow
-            <span aria-hidden="true">→</span>
-          </span>
-        </a>
+      {categories.map((category) => (
+        <article class="workflow-card">
+          <span class="workflow-number">{category.number}</span>
+          <h3>{category.name}</h3>
+          <p class="workflow-description">{category.description}</p>
+          <ul class="workflow-items">
+            {category.items.map((item) => <li>{item}</li>)}
+          </ul>
+        </article>
       ))}
     </div>
 
@@ -50,7 +87,7 @@ import { workflows } from '../../data/workflows';
 
   .workflow-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
   }
 
@@ -61,7 +98,6 @@ import { workflows } from '../../data/workflows';
     padding: 24px 22px;
     border: 1px solid var(--border);
     background: var(--surface);
-    text-decoration: none;
     transition: border-color 200ms ease-out, background 200ms ease-out, transform 200ms ease-out;
   }
 
@@ -81,7 +117,7 @@ import { workflows } from '../../data/workflows';
   }
 
   .workflow-card h3 {
-    margin-bottom: 18px;
+    margin-bottom: 10px;
     color: var(--text);
     font-size: 14.5px;
     font-weight: 700;
@@ -89,27 +125,31 @@ import { workflows } from '../../data/workflows';
     line-height: 1.35;
   }
 
-  .workflow-link {
-    display: inline-flex;
-    align-items: center;
+  .workflow-description {
+    margin: 0 0 18px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .workflow-items {
+    display: flex;
+    flex-wrap: wrap;
     gap: 6px;
-    margin-top: auto;
+    margin: auto 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .workflow-items li {
     color: var(--muted);
     font-family: var(--font-mono);
     font-size: 10px;
-    font-weight: 700;
-    letter-spacing: .5px;
-    text-transform: uppercase;
-    transition: color 200ms ease-out;
+    border: 1px solid var(--border);
+    background: var(--surface-band);
+    padding: 5px 9px;
+    line-height: 1.4;
   }
-
-  .workflow-link span {
-    color: var(--cyan);
-    transition: transform 200ms ease-out;
-  }
-
-  .workflow-card:hover .workflow-link { color: var(--accent); }
-  .workflow-card:hover .workflow-link span { transform: translateX(4px); }
 
   .workflow-cta {
     margin-top: 32px;
@@ -132,10 +172,7 @@ import { workflows } from '../../data/workflows';
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .workflow-card,
-    .workflow-link,
-    .workflow-link span { transition: none; }
+    .workflow-card { transition: none; }
     .workflow-card:hover { transform: none; }
-    .workflow-card:hover .workflow-link span { transform: none; }
   }
 </style>
