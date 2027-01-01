@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import WorkflowNavbar from '../components/my-workflow/WorkflowNavbar.astro';
+import SiteFooter from '../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Privacy Policy — Rizal"
+  description="How this static portfolio website handles contact inquiries, third-party fonts, and cookies."
+>
+  <WorkflowNavbar />
+  <main class="policy-page">
+    <div class="wrap">
+      <p class="eyebrow">Legal</p>
+      <h1>Privacy Policy</h1>
+      <p class="policy-lead">This website is a static portfolio with no analytics or advertising trackers installed. Here is what happens when you use it.</p>
+
+      <section>
+        <h2>Contact inquiries</h2>
+        <p>The form on the <a href="/contact">Contact page</a> runs in your browser only. It does not transmit, store, or send your name, email, or message to a server. To get in touch, use the email or social links listed on that page.</p>
+      </section>
+
+      <section>
+        <h2>Third-party fonts</h2>
+        <p>This site loads Space Grotesk and Space Mono from Google Fonts. Google may receive your IP address and browser details when those font files are requested, subject to <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>.</p>
+      </section>
+
+      <section>
+        <h2>Cookies and local storage</h2>
+        <p>This site does not set cookies or use local storage.</p>
+      </section>
+
+      <section>
+        <h2>Search Console verification</h2>
+        <p>A Google Search Console verification meta tag and HTML file are present in the site's head and root so ownership of the domain can be confirmed. They do not track visitors.</p>
+      </section>
+
+      <section>
+        <h2>External links</h2>
+        <p>Links to external profiles and resources lead to sites with their own privacy practices. Review their policies before sharing personal information.</p>
+      </section>
+
+      <section>
+        <h2>Questions</h2>
+        <p>If you have questions about this policy, reach out through the <a href="/contact">Contact page</a>.</p>
+      </section>
+    </div>
+  </main>
+  <SiteFooter />
+</BaseLayout>
+
+<style>
+  .policy-page {
+    padding: 168px 0 112px;
+    background: var(--bg);
+  }
+
+  .policy-page :global(.eyebrow) { color: var(--muted); }
+
+  h1 {
+    margin-bottom: 20px;
+    font-size: clamp(36px, 4vw, 56px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+  }
+
+  .policy-lead {
+    max-width: 640px;
+    margin-bottom: 48px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  section {
+    max-width: 760px;
+    margin-bottom: 32px;
+    padding: 24px 26px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  h2 {
+    margin-bottom: 10px;
+    color: var(--text);
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+  }
+
+  p {
+    color: var(--muted);
+    font-size: 14.5px;
+    line-height: 1.75;
+  }
+
+  a { color: var(--accent); }
+
+  @media (max-width: 1024px) {
+    .policy-page { padding: 136px 0 88px; }
+  }
+
+  @media (max-width: 640px) {
+    .policy-page { padding: 112px 0 64px; }
+  }
+</style>

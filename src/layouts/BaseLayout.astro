@@ -4,10 +4,60 @@ interface Props {
   description?: string;
 }
 
+const SITE_URL = 'https://rizalfreelance.vercel.app';
+
 const {
   title = "Rizal — Freelance Digital Marketer",
   description = "I help businesses build their online presence, reach the right audience, and generate more opportunities through SEO, content marketing, paid advertising, and website management."
 } = Astro.props;
+
+const canonical = `${SITE_URL}${Astro.url.pathname}`;
+const ogImage = `${SITE_URL}/og-image.png`;
+
+const sameAs = [
+  'https://www.linkedin.com/in/miftakhulrizal15/',
+  'https://github.com/Note315',
+  'https://portofoliorizall.vercel.app/',
+  'https://www.instagram.com/rizall_315/',
+  'https://www.facebook.com/miftakhulrizal15',
+];
+
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Person',
+      '@id': `${SITE_URL}/#person`,
+      name: 'Rizal',
+      jobTitle: 'Freelance Digital Marketer',
+      description: 'Freelance digital marketer based in Indonesia, helping businesses grow through SEO, content marketing, paid advertising, social media, and website management.',
+      url: SITE_URL,
+      image: ogImage,
+      sameAs,
+      knowsAbout: [
+        'Search Engine Optimization',
+        'Local SEO',
+        'Performance Marketing',
+        'Meta Ads',
+        'Google Ads',
+        'Content Marketing',
+        'Social Media Marketing',
+        'CRM & Lifecycle Marketing',
+        'WordPress Management',
+        'GA4',
+        'GEO & AEO',
+      ],
+    },
+    {
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      name: 'Rizal — Freelance Digital Marketer',
+      url: SITE_URL,
+      inLanguage: 'en',
+      publisher: { '@id': `${SITE_URL}/#person` },
+    },
+  ],
+};
 ---
 
 <!DOCTYPE html>
@@ -17,10 +67,25 @@ const {
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="description" content={description} />
   <meta name="google-site-verification" content="weTLjL_6Cv0-XGAvYTEdxW33gScqIRoeZIZgXBdUZmA" />
+  <link rel="canonical" href={canonical} />
   <title>{title}</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Rizal — Freelance Digital Marketer" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Rizal — Freelance Digital Marketer" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={ogImage} />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json" is:inline set:html={JSON.stringify(structuredData)} />
 </head>
 <body>
   <slot />

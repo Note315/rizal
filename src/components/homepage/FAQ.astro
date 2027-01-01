@@ -1,5 +1,43 @@
 ---
+const faqs = [
+  {
+    question: 'Do you work with international clients?',
+    answer: "Yes. I'm based in Indonesia and available to work with clients worldwide. I'm comfortable communicating in English and collaborating with remote teams.",
+  },
+  {
+    question: 'What types of businesses do you work with?',
+    answer: 'I can support startups, small and medium-sized businesses, B2B companies, and growing businesses that need help with their digital marketing.',
+  },
+  {
+    question: 'Can I hire you for just one service?',
+    answer: 'Yes. You can hire me for a specific project or service, such as SEO, website management, content writing, or social media support.',
+  },
+  {
+    question: 'Do you offer ongoing monthly support?',
+    answer: 'Yes. I can provide ongoing support based on your business needs and the agreed scope of work.',
+  },
+  {
+    question: 'How much do your services cost?',
+    answer: 'Pricing depends on the type of service, project scope, and expected workload. Get in touch to discuss your requirements and receive a suitable proposal.',
+  },
+  {
+    question: 'How do we get started?',
+    answer: "Simply contact me and tell me about your business, goals, and what kind of support you need. We'll discuss the next steps together.",
+  },
+];
+
+const faqSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((item) => ({
+    '@type': 'Question',
+    name: item.question,
+    acceptedAnswer: { '@type': 'Answer', text: item.answer },
+  })),
+};
 ---
+
+<script type="application/ld+json" is:inline set:html={JSON.stringify(faqSchema)} />
 
 <section id="faq" class="home-section home-section--divider">
   <div class="wrap home-reveal">
@@ -7,12 +45,9 @@
     <h2 class="section-title">Frequently Asked Questions</h2>
     <p class="section-description">Quick answers about how I work, who I support, and how to get started.</p>
     <div class="faq-grid">
-      <article class="faq-card"><h3>Do you work with international clients?</h3><p>Yes. I'm based in Indonesia and available to work with clients worldwide. I'm comfortable communicating in English and collaborating with remote teams.</p></article>
-      <article class="faq-card"><h3>What types of businesses do you work with?</h3><p>I can support startups, small and medium-sized businesses, B2B companies, and growing businesses that need help with their digital marketing.</p></article>
-      <article class="faq-card"><h3>Can I hire you for just one service?</h3><p>Yes. You can hire me for a specific project or service, such as SEO, website management, content writing, or social media support.</p></article>
-      <article class="faq-card"><h3>Do you offer ongoing monthly support?</h3><p>Yes. I can provide ongoing support based on your business needs and the agreed scope of work.</p></article>
-      <article class="faq-card"><h3>How much do your services cost?</h3><p>Pricing depends on the type of service, project scope, and expected workload. Get in touch to discuss your requirements and receive a suitable proposal.</p></article>
-      <article class="faq-card"><h3>How do we get started?</h3><p>Simply contact me and tell me about your business, goals, and what kind of support you need. We'll discuss the next steps together.</p></article>
+      {faqs.map((faq) => (
+        <article class="faq-card"><h3>{faq.question}</h3><p>{faq.answer}</p></article>
+      ))}
     </div>
   </div>
 </section>

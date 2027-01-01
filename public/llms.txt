@@ -1,0 +1,31 @@
+# Rizal — Freelance Digital Marketer
+
+> Freelance digital marketer based in Indonesia, working with clients worldwide across performance marketing, search marketing, content, social media, CRM & lifecycle, and website & marketing analytics.
+
+## Core pages
+- [Homepage](https://rizalfreelance.vercel.app/): Services, workflow categories, experience, process, and FAQ.
+- [About](https://rizalfreelance.vercel.app/about): Background and working approach.
+- [Services](https://rizalfreelance.vercel.app/services): Digital marketing services and engagement options.
+- [Portfolio](https://rizalfreelance.vercel.app/portfolio): Selected project scope and work examples.
+- [Blog](https://rizalfreelance.vercel.app/blog): Practical guides on SEO, GEO & AEO, content, ads, and websites.
+  - [Local service pages that rank](https://rizalfreelance.vercel.app/blog/local-service-pages): Search intent, Google Business Profile alignment, and internal linking.
+  - [AI search & answer engines](https://rizalfreelance.vercel.app/blog/geo-aeo-guide): GEO/AEO structure, direct answers, and entity framing.
+  - [Lean editorial calendar](https://rizalfreelance.vercel.app/blog/lean-editorial-calendar): Turning customer questions into a sustainable content schedule.
+  - [WordPress maintenance habits](https://rizalfreelance.vercel.app/blog/wordpress-maintenance-habits): Updates, backups, redirects, Core Web Vitals, and indexing checks.
+  - [Paid ads budget alignment](https://rizalfreelance.vercel.app/blog/paid-ads-budget-alignment): Tracking, message match, negative keywords, and business metrics.
+  - [Short-form video hooks](https://rizalfreelance.vercel.app/blog/short-form-video-hooks): Hook, Body, CTA structure and variation testing.
+- [Contact](https://rizalfreelance.vercel.app/contact): Contact channels and inquiry form.
+- [Privacy Policy](https://rizalfreelance.vercel.app/privacy-policy): Data handling for this static website.
+
+## My Workflow
+- [My Workflow overview](https://rizalfreelance.vercel.app/my-workflow/): Six core marketing functions and how each is approached.
+- [Performance Marketing](https://rizalfreelance.vercel.app/my-workflow/performance-marketing/): Meta Ads and Google Ads workflow, tracking, creative testing, automation, CRO, tools, and a hypothetical Kopi Senja campaign example.
+- [Search Marketing](https://rizalfreelance.vercel.app/my-workflow/search-marketing/): SEO, Local SEO, Technical SEO, GEO & AEO, and search performance analysis.
+- [Content & Inbound Marketing](https://rizalfreelance.vercel.app/my-workflow/content-inbound-marketing/): Content strategy, SEO writing, copywriting, planning, and optimization.
+- [Social Media & Community Marketing](https://rizalfreelance.vercel.app/my-workflow/social-community-marketing/): Organic social, strategy, content management, and community engagement.
+- [CRM & Lifecycle Marketing](https://rizalfreelance.vercel.app/my-workflow/crm-lifecycle-marketing/): Email marketing, newsletters, segmentation, and lifecycle planning.
+- [Website & Marketing Analytics](https://rizalfreelance.vercel.app/my-workflow/website-marketing-analytics/): WordPress management, landing page optimization, GA4, GTM, Looker Studio, and reporting.
+
+## Machine-readable
+- [Sitemap](https://rizalfreelance.vercel.app/sitemap.xml)
+- [robots.txt](https://rizalfreelance.vercel.app/robots.txt)
