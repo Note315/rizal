@@ -1,0 +1,62 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WorkflowNavbar from '../../components/my-workflow/WorkflowNavbar.astro';
+import PerformanceMarketing from '../../components/my-workflow/PerformanceMarketing.astro';
+import MetaAdsCaseStudy from '../../components/meta-ads/MetaAdsCaseStudy.astro';
+import SiteFooter from '../../components/shared/SiteFooter.astro';
+---
+
+<BaseLayout
+  title="Performance Marketing Workflow — Rizal"
+  description="How I plan, track, create, manage, and improve Meta Ads and Google Ads campaigns using reliable measurement, creative testing, automation, and performance analysis."
+>
+  <WorkflowNavbar />
+  <main>
+    <PerformanceMarketing />
+    <MetaAdsCaseStudy />
+    <section id="cta" class="pm-final-cta">
+      <div class="wrap cta-inner">
+        <p class="eyebrow">05 / Next Step</p>
+        <h2>Ready to Improve Your Advertising?</h2>
+        <p>Let's discuss your business goals and find a better way to manage and improve your advertising campaigns.</p>
+        <a href="/contact" class="btn-pink">Let's Work Together</a>
+      </div>
+    </section>
+  </main>
+  <SiteFooter />
+</BaseLayout>
+
+<style>
+  .pm-final-cta {
+    padding: 112px 48px;
+    background: var(--surface);
+    text-align: center;
+  }
+
+  .pm-final-cta :global(.eyebrow) { justify-content: center; color: var(--muted); }
+
+  h2 {
+    margin-bottom: 16px;
+    color: var(--text);
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+    line-height: 1.1;
+  }
+
+  .cta-inner > p:not(.eyebrow) {
+    max-width: 540px;
+    margin: 0 auto 36px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.75;
+  }
+
+  @media (max-width: 1024px) {
+    .pm-final-cta { padding: 88px 24px; }
+  }
+
+  @media (max-width: 640px) {
+    .pm-final-cta { padding: 64px 24px; }
+  }
+</style>

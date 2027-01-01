@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import WorkflowNavbar from '../../components/my-workflow/WorkflowNavbar.astro';
+import CategoryDetail from '../../components/my-workflow/CategoryDetail.astro';
+import SiteFooter from '../../components/shared/SiteFooter.astro';
+import { workflowCategories } from '../../data/workflowCategories';
+
+export function getStaticPaths() {
+  return workflowCategories
+    .filter((category) => category.slug)
+    .map((category) => ({
+      params: { category: category.slug },
+      props: { category },
+    }));
+}
+
+const { category } = Astro.props;
+---
+
+<BaseLayout title={`${category.name} Workflow — Rizal`} description={category.description}>
+  <WorkflowNavbar />
+  <CategoryDetail category={category} />
+  <SiteFooter />
+</BaseLayout>

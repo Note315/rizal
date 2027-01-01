@@ -1,42 +1,5 @@
 ---
-const categories = [
-  {
-    number: '01',
-    name: 'Performance Marketing',
-    description: 'Paid campaigns planned, tracked, and optimized for measurable results.',
-    items: ['Meta Ads', 'Google Ads', 'Campaign Strategy', 'Conversion Tracking', 'Campaign Optimization'],
-  },
-  {
-    number: '02',
-    name: 'Search Marketing',
-    description: 'Build visibility across organic, local, technical, and AI-powered search.',
-    items: ['SEO', 'Local SEO', 'Technical SEO', 'GEO & AEO', 'Search Performance Analysis'],
-  },
-  {
-    number: '03',
-    name: 'Content & Inbound Marketing',
-    description: 'Audience-focused content that attracts, informs, and converts.',
-    items: ['Content Strategy', 'SEO Content Writing', 'Website Copywriting', 'Content Planning', 'Content Optimization'],
-  },
-  {
-    number: '04',
-    name: 'Social Media & Community Marketing',
-    description: 'Consistent channel management and genuine audience engagement.',
-    items: ['Organic Social Media', 'Social Media Strategy', 'Content Management', 'Community Engagement'],
-  },
-  {
-    number: '05',
-    name: 'CRM & Lifecycle Marketing',
-    description: 'Nurture leads and retain customers through structured email journeys.',
-    items: ['Email Marketing', 'Newsletter Campaigns', 'Customer Segmentation', 'Lifecycle Campaign Planning'],
-  },
-  {
-    number: '06',
-    name: 'Website & Marketing Analytics',
-    description: 'Reliable tracking, optimization, and reporting for clearer decisions.',
-    items: ['WordPress Management', 'Landing Page Optimization', 'GA4', 'Google Tag Manager', 'Looker Studio', 'Performance Reporting'],
-  },
-];
+import { workflowCategories } from '../../data/workflowCategories';
 ---
 
 <section id="workflow" class="home-section home-section--band">
@@ -53,19 +16,21 @@ const categories = [
     </div>
 
     <div class="workflow-grid">
-      {categories.map((category) => (
-        <article class="workflow-card">
+      {workflowCategories.map((category) => (
+        <a href={category.href} class="workflow-card">
           <span class="workflow-number">{category.number}</span>
           <h3>{category.name}</h3>
           <p class="workflow-description">{category.description}</p>
-          <ul class="workflow-items">
-            {category.items.map((item) => <li>{item}</li>)}
+          <ul class="workflow-items" aria-label="Related skills">
+            {category.skills.map((skill) => <li>{skill}</li>)}
           </ul>
-        </article>
+          <span class="workflow-link">
+            View Workflow
+            <span aria-hidden="true">→</span>
+          </span>
+        </a>
       ))}
     </div>
-
-    <a href="/my-workflow/" class="btn-outline workflow-cta">Explore My Workflow</a>
   </div>
 </section>
 
@@ -93,11 +58,11 @@ const categories = [
 
   .workflow-card {
     display: flex;
-    min-height: 142px;
     flex-direction: column;
     padding: 24px 22px;
     border: 1px solid var(--border);
     background: var(--surface);
+    text-decoration: none;
     transition: border-color 200ms ease-out, background 200ms ease-out, transform 200ms ease-out;
   }
 
@@ -136,7 +101,7 @@ const categories = [
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
-    margin: auto 0 0;
+    margin: 0 0 18px;
     padding: 0;
     list-style: none;
   }
@@ -151,9 +116,27 @@ const categories = [
     line-height: 1.4;
   }
 
-  .workflow-cta {
-    margin-top: 32px;
+  .workflow-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    color: var(--muted);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    transition: color 200ms ease-out;
   }
+
+  .workflow-link span {
+    color: var(--cyan);
+    transition: transform 200ms ease-out;
+  }
+
+  .workflow-card:hover .workflow-link { color: var(--accent); }
+  .workflow-card:hover .workflow-link span { transform: translateX(4px); }
 
   @media (max-width: 900px) {
     .workflow-head {
@@ -168,11 +151,13 @@ const categories = [
 
   @media (max-width: 600px) {
     .workflow-grid { grid-template-columns: minmax(0, 1fr); }
-    .workflow-card { min-height: 0; }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .workflow-card { transition: none; }
+    .workflow-card,
+    .workflow-link,
+    .workflow-link span { transition: none; }
     .workflow-card:hover { transform: none; }
+    .workflow-card:hover .workflow-link span { transform: none; }
   }
 </style>
