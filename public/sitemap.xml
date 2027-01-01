@@ -2,49 +2,79 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
    <url>
       <loc>https://rizalfreelance.vercel.app/</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>daily</changefreq>
       <priority>1.0</priority>
    </url>
    <url>
       <loc>https://rizalfreelance.vercel.app/about</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://rizalfreelance.vercel.app/services</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
       <loc>https://rizalfreelance.vercel.app/my-workflow</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.8</priority>
    </url>
    <url>
-      <loc>https://rizalfreelance.vercel.app/my-workflow/meta-ads</loc>
-      <lastmod>2026-12-30</lastmod>
+      <loc>https://rizalfreelance.vercel.app/my-workflow/performance-marketing/</loc>
+      <lastmod>2027-01-01</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://rizalfreelance.vercel.app/my-workflow/search-marketing/</loc>
+      <lastmod>2027-01-01</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://rizalfreelance.vercel.app/my-workflow/content-inbound-marketing/</loc>
+      <lastmod>2027-01-01</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://rizalfreelance.vercel.app/my-workflow/social-community-marketing/</loc>
+      <lastmod>2027-01-01</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://rizalfreelance.vercel.app/my-workflow/crm-lifecycle-marketing/</loc>
+      <lastmod>2027-01-01</lastmod>
+      <changefreq>weekly</changefreq>
+      <priority>0.7</priority>
+   </url>
+   <url>
+      <loc>https://rizalfreelance.vercel.app/my-workflow/website-marketing-analytics/</loc>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>weekly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
       <loc>https://rizalfreelance.vercel.app/portfolio</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.7</priority>
    </url>
    <url>
       <loc>https://rizalfreelance.vercel.app/blog</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.6</priority>
    </url>
    <url>
       <loc>https://rizalfreelance.vercel.app/contact</loc>
-      <lastmod>2026-12-30</lastmod>
+      <lastmod>2027-01-01</lastmod>
       <changefreq>monthly</changefreq>
       <priority>0.5</priority>
    </url>

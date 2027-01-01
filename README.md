@@ -1,58 +1,56 @@
-# rizal — Astro.js Project
+# rizal — Astro.js Portfolio
 
-Astro.js project prepared for Google Stitch design integration.
+Portfolio & digital marketing site for Rizal, built with Astro (static output), deployed on Vercel at `https://rizalfreelance.vercel.app/`.
 
 ## Project Structure
 
 ```text
 rizal/
-|-- design-reference/
-|   `-- google-stitch/
-|       |-- pages/            # Raw Google Stitch HTML exports
-|       |-- assets/           # Reference assets and screenshots
-|       `-- DESIGN.md         # Shared design rules and notes
 |-- public/                   # Static files served from the site root
 |   |-- favicon.ico
 |   |-- favicon.svg
-|   |-- fonts/
-|   |-- icons/
-|   `-- images/
+|   |-- googlef828c6e19588a530.html   # Google Search Console verification
+|   `-- sitemap.xml
 |-- src/
-|   |-- assets/               # Assets imported by Astro components
 |   |-- components/
-|   |   |-- about/
-|   |   |-- blog/
-|   |   |-- contact/
-|   |   |-- homepage/
-|   |   |-- portfolio/
-|   |   |-- services/
-|   |   `-- shared/            # Components reused across pages
+|   |   |-- about/            # About page sections
+|   |   |-- blog/             # Blog page sections
+|   |   |-- contact/          # Contact page sections
+|   |   |-- homepage/         # Homepage sections & enhancements
+|   |   |-- my-workflow/      # My Workflow main & category detail components
+|   |   |-- portfolio/        # Portfolio page sections
+|   |   |-- services/         # Services page sections
+|   |   `-- shared/           # Components reused across pages
+|   |-- data/
+|   |   `-- workflowCategories.ts      # 6 marketing categories (single source)
 |   |-- layouts/
-|   |   `-- BaseLayout.astro
+|   |   `-- BaseLayout.astro           # Global HTML head, tokens & base styles
 |   `-- pages/
-|       |-- index.astro       # /
+|       |-- index.astro                # /
 |       |-- about.astro
 |       |-- services.astro
 |       |-- portfolio.astro
 |       |-- blog.astro
-|       `-- contact.astro
+|       |-- contact.astro
+|       `-- my-workflow/
+|           |-- index.astro                    # /my-workflow/
+|           |-- performance-marketing.astro    # /my-workflow/performance-marketing/
+|           `-- [category].astro               # 5 static category detail routes
 |-- AGENTS.md
 |-- astro.config.mjs
 |-- package-lock.json
 |-- package.json
-`-- tsconfig.json
+|-- tsconfig.json
+`-- vercel.json
 ```
 
-## Where to Put Files
+## Conventions
 
-- **Google Stitch HTML**: Paste each exported page's HTML into the matching file under `design-reference/google-stitch/pages/` (`homepage.html`, `about.html`, `services.html`, `portfolio.html`, `blog.html`, `contact.html`).
-- **Google Stitch Assets**: Put raw reference images, icons, or screenshots from Stitch into `design-reference/google-stitch/assets/`.
-- **Astro components**: Put page-specific components in the matching `src/components/<page>/` folder. Put components reused across pages in `src/components/shared/`.
-- **Pages and layouts**: Add route files in `src/pages/` and shared document markup in `src/layouts/`.
-- **Production Assets**:
-  - Static files referenced by URL path (e.g., `/images/...`, `/icons/...`, `/fonts/...`) go in `public/images/`, `public/icons/`, or `public/fonts/`.
-  - Assets imported directly in `.astro` files go in `src/assets/`.
-- **Design Rules**: Document shared colors, typography, spacing, and component notes in `design-reference/google-stitch/DESIGN.md`.
+- **Page-specific components** go in `src/components/<page>/`; shared components in `src/components/shared/`.
+- **Workflow categories** are defined once in `src/data/workflowCategories.ts` and consumed by the homepage My Workflow section, the `/my-workflow/` page, and category detail pages.
+- **Routes** are `.astro` files under `src/pages/`. Add new static category routes via `workflowCategories.ts` (`slug` + `skillNotes` + `approach`).
+- **Static assets** referenced by URL path go in `public/`.
+- **Colors & typography**: emerald palette tokens defined in `src/layouts/BaseLayout.astro`.
 
 ## Commands
 

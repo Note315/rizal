@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import WorkflowNavbar from '../../components/my-workflow/WorkflowNavbar.astro';
 import PerformanceMarketing from '../../components/my-workflow/PerformanceMarketing.astro';
-import MetaAdsCaseStudy from '../../components/meta-ads/MetaAdsCaseStudy.astro';
 import SiteFooter from '../../components/shared/SiteFooter.astro';
 ---
 
@@ -13,7 +12,86 @@ import SiteFooter from '../../components/shared/SiteFooter.astro';
   <WorkflowNavbar />
   <main>
     <PerformanceMarketing />
-    <MetaAdsCaseStudy />
+    <section id="case-study" class="pm-case-study">
+      <div class="wrap case-study-inner">
+        <p class="case-study-eyebrow">04 / Case Study</p>
+        <h2 class="case-study-title">Kopi Senja</h2>
+        <p class="case-study-subtitle">Planning a Local Coffee Shop Advertising Campaign</p>
+        <div class="case-study-content">
+          <div class="case-block">
+            <h3>Business Objective</h3>
+            <p>Increase local customer visits through Facebook and Instagram advertising.</p>
+          </div>
+          <div class="case-block">
+            <h3>Business Overview</h3>
+            <ul class="facts">
+              <li><strong>Products:</strong> Coffee and beverages</li>
+              <li><strong>Selling Price:</strong> Rp25,000</li>
+              <li><strong>Product Cost:</strong> Rp10,000</li>
+              <li><strong>Gross Profit:</strong> Rp15,000</li>
+              <li><strong>Target CPA:</strong> Rp6,000</li>
+              <li><strong>Testing Budget:</strong> Rp180,000</li>
+            </ul>
+          </div>
+        </div>
+        <div class="case-results">
+          <div class="results-panel">
+            <h3>Illustrative Testing Results</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">Campaign</th>
+                    <th scope="col">Spend</th>
+                    <th scope="col">Purchases</th>
+                    <th scope="col">CPA</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>Affordable Coffee</td>
+                    <td>Rp60,000</td>
+                    <td>8</td>
+                    <td>Rp7,500</td>
+                  </tr>
+                  <tr>
+                    <td>Comfortable Study Place</td>
+                    <td>Rp60,000</td>
+                    <td>15</td>
+                    <td>Rp4,000</td>
+                  </tr>
+                  <tr>
+                    <td>Weekend Hangout</td>
+                    <td>Rp60,000</td>
+                    <td>6</td>
+                    <td>Rp10,000</td>
+                  </tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td>Total</td>
+                    <td>Rp180,000</td>
+                    <td>29</td>
+                    <td>Rp6,207</td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+          <div class="results-analysis">
+            <p>
+              The Comfortable Study Place angle generated the lowest CPA among the three campaign concepts.
+            </p>
+            <p>
+              The next step would be to develop additional creative variations around this angle, review the other campaigns, and validate actual offline transactions.
+            </p>
+            <p class="disclaimer">
+              <strong>Note:</strong> These figures are hypothetical examples for demonstrating the campaign analysis process. They are not actual client results.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
     <section id="cta" class="pm-final-cta">
       <div class="wrap cta-inner">
         <p class="eyebrow">05 / Next Step</p>
@@ -27,36 +105,155 @@ import SiteFooter from '../../components/shared/SiteFooter.astro';
 </BaseLayout>
 
 <style>
-  .pm-final-cta {
-    padding: 112px 48px;
-    background: var(--surface);
-    text-align: center;
+  .pm-case-study {
+    padding: 112px 0;
+    background: var(--surface-band);
   }
 
-  .pm-final-cta :global(.eyebrow) { justify-content: center; color: var(--muted); }
+  .pm-case-study .wrap { position: relative; z-index: 1; }
 
-  h2 {
-    margin-bottom: 16px;
+  .case-study-eyebrow { color: var(--muted); }
+
+  .case-study-title {
+    margin: 0 0 8px;
     color: var(--text);
-    font-size: clamp(32px, 4vw, 52px);
+    font-size: 28px;
     font-weight: 700;
-    letter-spacing: -1.5px;
-    line-height: 1.1;
+    letter-spacing: -.5px;
   }
 
-  .cta-inner > p:not(.eyebrow) {
-    max-width: 540px;
-    margin: 0 auto 36px;
+  .case-study-subtitle {
     color: var(--muted);
     font-size: 16px;
-    line-height: 1.75;
+    line-height: 28px;
   }
 
+  .case-study-content { margin-top: 40px; }
+
+  .case-block {
+    display: flex;
+    flex-direction: column;
+    padding: 26px 24px;
+    border: 1px solid var(--border);
+    background: var(--surface);
+    transition: border-color 200ms ease-out, background 200ms ease-out;
+  }
+
+  .case-block:hover {
+    border-color: var(--accent);
+    background: var(--surface2);
+  }
+
+  .case-block h3 {
+    margin-bottom: 12px;
+    color: var(--text);
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -.2px;
+  }
+
+  .case-block p {
+    color: var(--text);
+    font-size: 13.5px;
+    line-height: 1.7;
+  }
+
+  .facts {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .facts li {
+    margin-bottom: 12px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .facts li strong {
+    color: var(--text);
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .case-results {
+    margin-top: 60px;
+  }
+
+  .results-panel {
+    margin-bottom: 40px;
+  }
+
+  .results-panel h3 {
+    margin: 0 0 20px;
+    color: var(--text);
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -.3px;
+  }
+
+  .table-wrap { overflow-x: auto; }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #27272A;
+    background: var(--surface);
+  }
+
+  th,
+  td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #27272A;
+    text-align: left;
+  }
+
+  th {
+    background: var(--surface2);
+    color: var(--cyan);
+    font-family: var(--font-mono);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  td {
+    color: var(--text);
+    font-size: 13.5px;
+    font-weight: 500;
+  }
+
+  th:not(:first-child),
+  td:not(:first-child) {
+    font-family: var(--font-mono);
+    text-align: right;
+  }
+
+  .results-analysis p {
+    margin-bottom: 14px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .disclaimer {
+    margin-top: 20px;
+    padding: 14px 16px;
+    border-left: 2px solid var(--pink);
+    background: var(--surface);
+    font-size: 12.5px !important;
+    line-height: 1.65 !important;
+  }
+
+  .disclaimer strong { color: var(--text); }
+
   @media (max-width: 1024px) {
-    .pm-final-cta { padding: 88px 24px; }
+    .pm-case-study { padding: 88px 0; }
   }
 
   @media (max-width: 640px) {
-    .pm-final-cta { padding: 64px 24px; }
+    .pm-case-study { padding: 64px 0; }
   }
 </style>
